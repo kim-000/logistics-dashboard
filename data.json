@@ -1,16 +1,16 @@
 {
-  "last_updated": "2026-12-04 07:54 KST/JST",
+  "last_updated": "2026-12-04 21:08 KST/JST",
   "fx": {
-    "usd_krw": 1326.77,
-    "usd_jpy": 160.86,
-    "jpy_100_krw": 824.8
+    "usd_krw": 1319.7,
+    "usd_jpy": 160.74,
+    "jpy_100_krw": 821.02
   },
   "news": {
     "logistics": [
       {
-        "title": "WTO 균열에 글로벌 물류질서 흔들…‘디지털 관세 장벽’ 비상, 해운·항만 공급망 블록화 덮친다",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHY1OE14SU9TQVBnMGJZZlRsRGlEMzBmUERETGxRNXdLRnlyOTU3LS1NOVdELV9KNTNpek9FVGs5aGhLZnFWSHZhUTBMZEptN1NhM09VWTlKSGdzOUM2cFlOOGxWUlJyaTFZ?oc=5",
-        "pubDate": "Fri, 08 May 2026",
+        "title": "민주당 美의회 장악에도 보호무역 지속…KMI “해운 영향 제한적, 불확실성은 확대”",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wQmwyZkxCbEdXTUxIUlM5eUFEODZuVTlwdS12TDIxbGJBaUtEMllSd2RDczZfd21Tc01yRHNmdjVPNUVlUjl6dG83anNWYkJkVll5YUZkcm1RMEdGSTdEaVduNDhKNzFhNDN3?oc=5",
+        "pubDate": "Tue, 10 Nov 2026",
         "source": "해사신문"
       },
       {
@@ -26,16 +26,16 @@
         "source": "서울경제"
       },
       {
-        "title": "美, 철강 파생제품 관세 전면 개편… 물류시장 ‘직격탄’",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6NTY1TEtHLUotYklRMUZOQ0dBVlNMTFRKdktwV29remZLZEdXZFJMQk4tR1FqaGVDdjliVXpPSUxobjVzWVotV3UzWmxiUFVRQjRjMlJoRjg2MEUzNmJxcnhSaEE0VWt4Sjlz?oc=5",
-        "pubDate": "Wed, 08 Jul 2026",
-        "source": "물류신문"
-      },
-      {
         "title": "美·中 무역휴전 2개월 연장…관세·희토류·한화오션 제재 유예 1월까지",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
         "pubDate": "Tue, 10 Nov 2026",
         "source": "CEO저널"
+      },
+      {
+        "title": "미·중 '무역 휴전' 쌍끌이 연장…내년 1월까지 관세·제재 유예",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81emRwcWlzemVEODZYTTMybGtmbjVJa3RKRUM5djZKZ1FQY2dEeF9rcmUxdlVOOC1hajB2QzgyNExMamZIT3NiMUE4T2N6YzlFSDltWDh5alZhQQ?oc=5",
+        "pubDate": "Tue, 10 Nov 2026",
+        "source": "파이낸셜뉴스"
       }
     ],
     "japan_domestic": [
@@ -52,9 +52,9 @@
         "source": "日本経済新聞"
       },
       {
-        "title": "データセンター建設、米政治の焦点に(The Economist)",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjSlhxTkhpbTdQbUhBWHNFY0FmU3pkRzBqNmVic3lXckZwQXIyVmx3VThmdV9PeDVGbGtHU0pMelJsRDB3MHdRc0UweWE4NTRvZFVxc1VOVnBIZWUtZ3NPa2UxeTc0YlVTdkdKag?oc=5",
-        "pubDate": "Tue, 08 Sep 2026",
+        "title": "いまの日本に「保守」はない 片山杜秀・慶大教授、迎合政治を憂う",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVTdzZERkMUhsTlJ4MnU5UUF3RGFXUFY3V1plMExRSVJSODRBRlJ0NU0wMnFUaHNCYTdBS1ZMbWdRaFE3VTNFRGE3UnZqVmVkUGJmNkdDdGhQUGlyLVVsbS05b3k3YkE1cVh3cQ?oc=5",
+        "pubDate": "Sat, 03 Oct 2026",
         "source": "日本経済新聞"
       },
       {
@@ -64,18 +64,18 @@
         "source": "第一ライフ資産運用経済研究所"
       },
       {
-        "title": "韓国で「日本に好感」、過去最高の54.3% 政治・外交もプラス要因に",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBZZ1NKXzdaNjlWbjZMVk9aZUk2clA1dXJWbnk4XzR5QmxoYjZVdmZFNTQ3R0JWbWVKbWloMWJNY0V3NlJXdkFJNThaTTE2dXFEbEl0SnZZVDV2ZWZDU2lfRGRnSFRCTjFWcmlqaQ?oc=5",
-        "pubDate": "Mon, 03 Aug 2026",
+        "title": "データセンター建設、米政治の焦点に(The Economist)",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBjSlhxTkhpbTdQbUhBWHNFY0FmU3pkRzBqNmVic3lXckZwQXIyVmx3VThmdV9PeDVGbGtHU0pMelJsRDB3MHdRc0UweWE4NTRvZFVxc1VOVnBIZWUtZ3NPa2UxeTc0YlVTdkdKag?oc=5",
+        "pubDate": "Tue, 08 Sep 2026",
         "source": "日本経済新聞"
       }
     ],
     "japan_visa": [
       {
-        "title": "特定技能・自社支援】「Shienmee」が大型アップデート ビザ申請書類の自動作成と「やることナビゲーション」を搭載",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE01SG95RkNEaTI2UWJ0TEROZGRfel9acUJocVlmTmRBZW5ZdkcyS3F1YUdIT3UzS1hpUFJyem5rQjFkNDRkRjJCczA5UmlqYmJsNHIzTmpYWXVSekdLQUw1WTF4WHFzdUZo?oc=5",
-        "pubDate": "Fri, 27 Nov 2026",
-        "source": "ニコニコニュース"
+        "title": "宿泊分野特定技能・育成就労協議会",
+        "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOc2Y1WDNWWkhkc1lLS19uaTZ6czJYOEE0ZmpNVTNDWWp3eDNERk9xenZGZGFLX2xoTG5ZRVhLX1JFTW9UbWJuSDN6TGg1SFpFR0YxVjA2R2tJcV9wX3phU1A3dHdqX2tOUW5NUGQ0R0RNdk1RTVdNMjZ6UDNmZUhMYmx6dE1mMW5oWWFoSk14bkRoUzNjd1puNUpRVXdNY1hyX2pOQ1YyVENPdkdoWjBzZEhRSng0TjVJeXU2VGZHZUw2Q1pBOWc?oc=5",
+        "pubDate": "Fri, 13 Nov 2026",
+        "source": "国土交通省"
       },
       {
         "title": "特定技能２号に「在留５年」 政府、来年１月施行方針：時事ドットコム",
@@ -84,25 +84,31 @@
         "source": "時事ドットコム"
       },
       {
-        "title": "在留・永住手続き手数料が10月から大幅引き上げ 外国人ら「暮らしていけない」、社員本人分の全額補助に踏み切る企業も",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fd2RZbVlRMEE2bndGSmNDV21fZTZTTVJiODI4cEtBcmtUOXFpbi0tSHN6RnNJbzFTaW9haWlJSXkwNVpGSEdWbVZ0Vnh5SnhhcUFQMA?oc=5",
-        "pubDate": "Mon, 28 Sep 2026",
-        "source": "中日新聞Web"
+        "title": "キルギスに関する情報 | 出入国在留管理庁",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE05N0h4V1c1NEVtTV9XWEZuamQyTHJPcW5EUjA4MTZIdzloNm90YzNPZ3BUU2JkMnp0Q0d5RERZNENZSFIzSnpjTVRnald6ZkgzMGx6TGo1d0EycG1yRG9BR1BaMDBETTA?oc=5",
+        "pubDate": "Tue, 14 Apr 2026",
+        "source": "法務省"
       },
       {
-        "title": "【自動車運送業分野】特定技能人財の海外育成、2026年11月下旬に法務省出入国在留管理庁・外務省による現地視察",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1KTUdiclJvMnNCd1VEMlhJM0ZLZnJULWNUd0N6RExhckxQR3ZyN1pXdk1qTHNkTXRTMEd5OHpuN2hlemdodTZpWlRCNFZ5aHcycGlSUHZPQnN1RXlwdlEzSzZfUDdkcVhXU0E?oc=5",
-        "pubDate": "Thu, 26 Nov 2026",
-        "source": "PR TIMES"
+        "title": "物流・自動車：物流倉庫分野における特定技能外国人・育成就労外国人の受入れについて",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeDNXWE1OVlp0cmFFMjVMSXVPWGJkNWlXdEk4ZFdyZm10LWFLVzViNENoU1EydW82XzE3aVlDenc2bXptd21wMWVwMlBOZlpOUU9TUTFDQ1hETUNtX2wwMWtBZFpiVmFVUGdZa29MUmZtMl9k?oc=5",
+        "pubDate": "Wed, 03 Jun 2026",
+        "source": "国土交通省"
       },
       {
-        "title": "外国人の在留手数料が最大12.5倍に 介護に造船、外国人材に頼る企業の負担増",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB0TXBRWXY3UFBRbmR2UVhjRTFaUDdOc0FHb0tDeEVTUmYyRUJRRlkwTVlxNzFJU2hIOFU2YjAzT1RucFo4emh4cHF3Mm9kU0t0VXUwb3ROa2s0NlNVSDA1bnlrcU1URTg?oc=5",
-        "pubDate": "Mon, 28 Sep 2026",
-        "source": "日経ビジネス電子版"
+        "title": "在留資格「特定技能」について (農業分野)",
+        "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE1nNHRwaU5CclIwMkw3cUIyMm1mLWJSX2VWeXBtU282SkdVS2NHMHdMTktoVXdXbGlTd21fVjRzU21jWFBQOVdQLS1rR2Fyb1JpWEFrSlR3YktJTTBmRUE?oc=5",
+        "pubDate": "Sat, 14 Dec 2019",
+        "source": "農林水産省"
       }
     ],
     "global": [
+      {
+        "title": "이호성 하나은행장, ‘제63회 무역의 날’ 은탑산업훈장 수훈",
+        "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE80MDdvQWx4bEZ4TFRramZzRTVtYlFJOWlxaUo4akY2S1RoQV9CaFdsOEQ4blhQYmdvYklKYWd5Ym5qZU8tam1wbjBnS1A4eHdnOFFtTVMzVUQyQ2tkZzN6VnVFLThzQi11M1pXdXBhRQ?oc=5",
+        "pubDate": "Fri, 04 Dec 2026",
+        "source": "이코노뉴스"
+      },
       {
         "title": "[산업종합저널 | INDUSTRY SIGNAL] 외환보유액 4,405억弗 축소 속 대미 수출 쏠림…글로벌 금리·환율 변동성 대응 분수령",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82S0dkTEVnRG9RcGg3a2tydWhiV1JfQ1B4V3hlYnVUaG1kTG9hODVjVGNQWU9Kaldtc3hzVmtLSEhSeHRtZW9DVjczQmJRLTlUREhz?oc=5",
@@ -126,12 +132,6 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
         "pubDate": "Wed, 30 Sep 2026",
         "source": "에듀진 인터넷 교육신문"
-      },
-      {
-        "title": "인천중기청, “수출자금 조달과 환리스크 관리“ 세미나 개최",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YT2laMU43ZnNYUmkzX24tbDRtTzcxTExQN2Y5SUQ2S3JQRkVkNkdKNWdIVlpPUjIzZ2NBZ2xWR2RZWmNZTWtOWGY1dElpeW94bW9tN185YTNSYlUzWDZOazBJa0VvZw?oc=5",
-        "pubDate": "Fri, 16 Oct 2026",
-        "source": "한국미디어뉴스"
       }
     ]
   }
