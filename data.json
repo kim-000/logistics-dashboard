@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-09 17:40 KST/JST",
+  "last_updated": "2026-12-10 08:47 KST/JST",
   "fx": {
     "usd_krw": 1318.9,
     "usd_jpy": 160.66,
@@ -7,12 +7,6 @@
   },
   "news": {
     "logistics": [
-      {
-        "title": "[지인엽의 법과 경제] 전략산업정책, 보호무역의 귀환이 아니다",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DNDVkaUg5cmJmZkNRLW52a1JROHp6NHlFazFyaEYtM05hemdvcFNvMWVDUHhlX285MklTQ19SVnNDa1RuUFpSaENUTXF1Wl9VU1BKYlQtcE5UdldfMXlsWFFacmdRX1hnTG5OZ0VR?oc=5",
-        "pubDate": "Tue, 08 Dec 2026",
-        "source": "아시아투데이"
-      },
       {
         "title": "WTO 균열에 글로벌 물류질서 흔들…‘디지털 관세 장벽’ 비상, 해운·항만 공급망 블록화 덮친다",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHY1OE14SU9TQVBnMGJZZlRsRGlEMzBmUERETGxRNXdLRnlyOTU3LS1NOVdELV9KNTNpek9FVGs5aGhLZnFWSHZhUTBMZEptN1NhM09VWTlKSGdzOUM2cFlOOGxWUlJyaTFZ?oc=5",
@@ -32,6 +26,12 @@
         "source": "한국경제"
       },
       {
+        "title": "中, 대미 24% 추가관세·희토류 수출통제 유예 내년 1월까지 연장",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxRU9kc0VvaHBZeHFCZjVjUXR1WTBxMzUwRy05TThiRTVjVEsxSVVaUFZaLTEzcGZDMllGcDJzbFZoS0ZqdWtoLWwzZGhhQmtIQXfSAVNBVV95cUxNcE01MVhPdzhQckxRbnRLUTN3UWljNHFybEZRRGVpNzY4blJWd0dZbTZCUm5KS3ZjYkFCTkxNcEZVaGFoZm56QTl3eTN0OUFPaTBpRQ?oc=5",
+        "pubDate": "Mon, 09 Nov 2026",
+        "source": "서울경제"
+      },
+      {
         "title": "美·中 무역휴전 2개월 연장…관세·희토류·한화오션 제재 유예 1월까지",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
         "pubDate": "Tue, 10 Nov 2026",
@@ -40,34 +40,34 @@
     ],
     "japan_domestic": [
       {
-        "title": "資産格差に寄り添う政治を 階層対立の先鋭化に懸念",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxc1VfamZYWi0wQTZkcjY1b3MwMnpsaXhZT0themFqVmZXNlZQWllwZVNuSHRuMnhseEdFa3RVa1RESnN4aGt1eTRZaXBBV2dpcmNheDY1aG5Qc0c3NzhTcDM3dElGaHhpRExUaQ?oc=5",
-        "pubDate": "Tue, 06 Oct 2026",
-        "source": "日本経済新聞"
-      },
-      {
         "title": "イベントカレンダー『各国の主要政治・経済イベント予定』(2026年12月号) | 阿原 健一郎 | 第一ライフ資産運用経済研究所",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkcGs5WlRzekRtVE45Mld2dnFCT3BxWUx1b0NYM3NYU0NOVUpacDdUa3B2b1RuSkp0TjlLM2FmQ2RNMC1rRFkxWmZLaC1xQWFOdEY5RWNITEs1UQ?oc=5",
         "pubDate": "Wed, 18 Nov 2026",
         "source": "第一ライフ資産運用経済研究所"
       },
       {
-        "title": "ベトナムの政治経済情勢 (2026年5月28日 No.3730)",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9adnZEb1FoVzBpQk5XVGlEOG5ocTRuNFRMMHN3aTVMSm5XcURRN2NJNUNlcGk3Q1JLUzByUFdyUWVnZFFvLThLVDdiYkx0anVkejdYRmw0Mzc3Q1dBUkVHVXlHemJfaXJjUzdZ?oc=5",
-        "pubDate": "Thu, 28 May 2026",
-        "source": "日本経済団体連合会"
+        "title": "資産格差に寄り添う政治を 階層対立の先鋭化に懸念",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBxc1VfamZYWi0wQTZkcjY1b3MwMnpsaXhZT0themFqVmZXNlZQWllwZVNuSHRuMnhseEdFa3RVa1RESnN4aGt1eTRZaXBBV2dpcmNheDY1aG5Qc0c3NzhTcDM3dElGaHhpRExUaQ?oc=5",
+        "pubDate": "Tue, 06 Oct 2026",
+        "source": "日本経済新聞"
       },
       {
-        "title": "「政経分離」から「政経バランス」へ ～経済安全保障時代の日中関係～",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB2WnFaNXJ6Q1NkNVAxd2tocHg5ay1DRnVOWGZaaHl3NUlMQXZ2c3BpZDA3eWVwQ2JTVzVlZDJIU1RQcVU1UnB4Nk15NGxZZFdHN2NOMEVXQTB2a0FYd3RXMjY5WE16SzQ?oc=5",
-        "pubDate": "Wed, 27 May 2026",
-        "source": "地経学研究所"
+        "title": "＜正論＞長門～大和の継承と保守政治 日本経済大学准教授・久野潤",
+        "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBMblNKUVhrYjg5MXR3UzlPd1A3Zmk4NUl2akQwcEc3WHVjdHpuNnRCdUpRZE1WZlNfeEJFR2dSSk9PQ2Vyd2dPYURXcFotbE1nNklzX0tLTTdFN2ppeFdyUEhjYi1hSFBBUkNBc3pkdzU2ZTZNS2c?oc=5",
+        "pubDate": "Tue, 08 Sep 2026",
+        "source": "産経ニュース"
       },
       {
-        "title": "日本経済の歴史から、時代背景や社会の変容を研究する｜政治経済学部・日向祥子ゼミ ｜明治大学",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE1oemluZ0YxM1ZJalBRSmU3LXA0ODFUNWxCT2liWmJRekx5RTg3X2JLSlNUZVltZEFkTXRMVXVMWTlPU0tiYVl3OFpPSlYtczN6Tmc?oc=5",
-        "pubDate": "Mon, 11 May 2026",
-        "source": "Meiji NOW"
+        "title": "いまの日本に「保守」はない 片山杜秀・慶大教授、迎合政治を憂う",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pVTdzZERkMUhsTlJ4MnU5UUF3RGFXUFY3V1plMExRSVJSODRBRlJ0NU0wMnFUaHNCYTdBS1ZMbWdRaFE3VTNFRGE3UnZqVmVkUGJmNkdDdGhQUGlyLVVsbS05b3k3YkE1cVh3cQ?oc=5",
+        "pubDate": "Sat, 03 Oct 2026",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "日本のGDPが27年に6位転落へ : 円安で目減り、生産性も低迷―IMF見通し",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1KYWloalhkQy1qS0xiRkdhVW83cnh2T3JPNFJodWQydk5EZjBuYk5URlhKS1E5SWNHQlhIazc3TGc3SU1QaWVfVktfX2RPMTZkU3dqVw?oc=5",
+        "pubDate": "Fri, 23 Oct 2026",
+        "source": "Nippon.com"
       }
     ],
     "japan_visa": [
@@ -78,28 +78,28 @@
         "source": "にしやま行政書士事務所"
       },
       {
-        "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByN0VnMnh4cmd3VjdEbDh2ZTRGMm0tUmM3d2swdEY5X0Q3UEJ6X25UNXpRaDZfYllMeG9INzdXSVdFNkVHZk9qWGNRQnczVWthek1IU25RUElzZDByVHJJeUxMVQ?oc=5",
-        "pubDate": "Tue, 04 Aug 2026",
-        "source": "時事ドットコム"
-      },
-      {
         "title": "物流・自動車：物流倉庫分野における特定技能外国人・育成就労外国人の受入れについて",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeDNXWE1OVlp0cmFFMjVMSXVPWGJkNWlXdEk4ZFdyZm10LWFLVzViNENoU1EydW82XzE3aVlDenc2bXptd21wMWVwMlBOZlpOUU9TUTFDQ1hETUNtX2wwMWtBZFpiVmFVUGdZa29MUmZtMl9k?oc=5",
         "pubDate": "Wed, 03 Jun 2026",
         "source": "国土交通省"
       },
       {
-        "title": "飲食店への特定技能外国人の受け入れ、4月13日から一時停止へ。上限の５万人に達する見込み | 飲食店ドットコム ジャーナル",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RSDhUWF81eWYwNzRwRy1fSXF0Vzh2NlZnQmRTclpycnZGb3F4N3ZzelZvaFRZSjU0ZXEtb1JROUVkNldfMU1hZno4MHc5emZzaGVGeHM1ZWdoZlRO?oc=5",
-        "pubDate": "Fri, 10 Apr 2026",
-        "source": "飲食店ドットコム"
+        "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByN0VnMnh4cmd3VjdEbDh2ZTRGMm0tUmM3d2swdEY5X0Q3UEJ6X25UNXpRaDZfYllMeG9INzdXSVdFNkVHZk9qWGNRQnczVWthek1IU25RUElzZDByVHJJeUxMVQ?oc=5",
+        "pubDate": "Tue, 04 Aug 2026",
+        "source": "時事ドットコム"
       },
       {
         "title": "特定技能1号「受け入れ停止」でどうなる外食産業 外国人と日本人、どう共存すべき？【時事まとめ】",
         "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBIZVhsTnBrUXlsNW1oT0xoWkdldjVpTFhBR0o5TU1obmc1SHQybWNVX2dZLTVKWEUzUk9MV2JHeWVJX1dwQldnTU52X1g4MU9yM2k4bWEwMFFENWNqUWtLMjlST21oeS1lcXpSQ2dna0VhNU9SUlRzMQ?oc=5",
         "pubDate": "Fri, 01 May 2026",
         "source": "就活ニュースペーパーｂｙ朝日新聞"
+      },
+      {
+        "title": "飲食店への特定技能外国人の受け入れ、4月13日から一時停止へ。上限の５万人に達する見込み | 飲食店ドットコム ジャーナル",
+        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1RSDhUWF81eWYwNzRwRy1fSXF0Vzh2NlZnQmRTclpycnZGb3F4N3ZzelZvaFRZSjU0ZXEtb1JROUVkNldfMU1hZno4MHc5emZzaGVGeHM1ZWdoZlRO?oc=5",
+        "pubDate": "Fri, 10 Apr 2026",
+        "source": "飲食店ドットコム"
       }
     ],
     "global": [
@@ -128,10 +128,10 @@
         "source": "에듀진 인터넷 교육신문"
       },
       {
-        "title": "인천중기청, “수출자금 조달과 환리스크 관리“ 세미나 개최",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YT2laMU43ZnNYUmkzX24tbDRtTzcxTExQN2Y5SUQ2S3JQRkVkNkdKNWdIVlpPUjIzZ2NBZ2xWR2RZWmNZTWtOWGY1dElpeW94bW9tN185YTNSYlUzWDZOazBJa0VvZw?oc=5",
-        "pubDate": "Fri, 16 Oct 2026",
-        "source": "한국미디어뉴스"
+        "title": "\"나라 망한다\"던 1500원이 뉴노멀…'무역 흑자=원화 강세' 공식 깨졌다",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE96cDl5djZuenRFV0VwMWRWRWNVN25XcnBfVXBwQWxLWC1fM2I1UUwzMmpMNVZOTEFLcXhhV1hwOUxKWmVwZlFueEo0dnZKYkJIenk4alNKYV9WUQ?oc=5",
+        "pubDate": "Fri, 22 May 2026",
+        "source": "한국경제"
       }
     ]
   }
