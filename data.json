@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-13 19:53 KST/JST",
+  "last_updated": "2026-12-14 20:39 KST/JST",
   "fx": {
-    "usd_krw": 1325.55,
-    "usd_jpy": 161.32,
-    "jpy_100_krw": 821.69
+    "usd_krw": 1325.31,
+    "usd_jpy": 161.4,
+    "jpy_100_krw": 821.13
   },
   "news": {
     "logistics": [
@@ -32,30 +32,24 @@
         "source": "서울경제"
       },
       {
-        "title": "미·중 '무역 휴전' 쌍끌이 연장…내년 1월까지 관세·제재 유예",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE81emRwcWlzemVEODZYTTMybGtmbjVJa3RKRUM5djZKZ1FQY2dEeF9rcmUxdlVOOC1hajB2QzgyNExMamZIT3NiMUE4T2N6YzlFSDltWDh5alZhQQ?oc=5",
+        "title": "美·中 무역휴전 2개월 연장…관세·희토류·한화오션 제재 유예 1월까지",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
         "pubDate": "Tue, 10 Nov 2026",
-        "source": "파이낸셜뉴스"
+        "source": "CEO저널"
       }
     ],
     "japan_domestic": [
       {
-        "title": "日曜サロン 政治記者が引き出すゲストの本音、日本の未来図",
-        "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOcmFSLVNiM1IxdWsza0NtQTRMNHo0WlhSLXdRcUYwWW5pQllrWnB6UFUxREtXNHI1c3RjMjdUOHAzejRqTzFrR1ZMRXoyWmxBM3M1YUZGLXJRc3hlZHVBWmpIV0M4NDMwWTVpLXpnc0VHOW9WdWd3dkRJNnZQeE5uTENveGFDSWpsMDE0NGg3amdqQQ?oc=5",
-        "pubDate": "Sat, 12 Dec 2026",
-        "source": "www.tv-tokyo.co.jp"
-      },
-      {
-        "title": "イーロン・マスク氏ら米テック右派に吹く逆風 技術万能主義に潜む危うさ",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1kaVBEcXZmd0hBYzBEQWhZamRwV2lxOUhtQnR1YVh5RVZnQWZ4WGRhLWZndVZxdzlsbVVTMHc2OThqRzNZa29kNmlCMGRUYjVERWhCZ2V4NS1XeFdrT252Q1NLeEYxT0RIc05qdQ?oc=5",
-        "pubDate": "Sat, 12 Dec 2026",
+        "title": "［社説］初の消費税減税へ 大局観なき政治は禍根を残す",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUS0tSjhvZXlsRV9SZ3Y3dllELTF3STQxVkwtYWlJRTRXMXN6VERhdlp1VS1LZks2YnJsX1NRWGlZNkVrNDF5UGtodVc3RVhCcUVZTkMzakU1RUJ1V01abV9ESkNLa2thajY2Zw?oc=5",
+        "pubDate": "Mon, 14 Dec 2026",
         "source": "日本経済新聞"
       },
       {
-        "title": "日経平均の現在地 7万円回復までの道のりは？",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5LT3lwZGZ2em1yVDJ3VEI0Rlo1dHp5djRGUTI3dzkwempNLXQ5OXJDcHU4eEFOWGVnR3FKNDJxbVBQNDk5UklWenEyUzA4YUpoOGlhWA?oc=5",
-        "pubDate": "Thu, 10 Dec 2026",
-        "source": "日経CNBC online"
+        "title": "消費税減税に自民党の変質を見る 紡いできた歴代首相への挽歌",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vRlZZRWV3QW9hemFrRkFrUzR5bV82MDN3bFl4MENGTmhybWpOMkQwbm5jRnJFSW1GOUZYWjExMXBrR2FwMUJrRl93ZUtoa1RLd3ZhY0JZQnZIWWJYTkZDRWc5UGVxS0E4ZFpTTg?oc=5",
+        "pubDate": "Mon, 14 Dec 2026",
+        "source": "日本経済新聞"
       },
       {
         "title": "【日本株】2027年のカレンダーから読む日本経済、押さえておきたいテーマと関連銘柄",
@@ -68,20 +62,26 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBkcGs5WlRzekRtVE45Mld2dnFCT3BxWUx1b0NYM3NYU0NOVUpacDdUa3B2b1RuSkp0TjlLM2FmQ2RNMC1rRFkxWmZLaC1xQWFOdEY5RWNITEs1UQ?oc=5",
         "pubDate": "Wed, 18 Nov 2026",
         "source": "第一ライフ資産運用経済研究所"
+      },
+      {
+        "title": "長期金利2.5%台「骨太ショック」前に 海外勢、高市財政へ懸念後退？",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ka0RhYXJvN3VvamRZNElvNGpXUGlQRWFSWlp1VGFSaGgwZ1BFQ0VnaXFPb21idko0R2lrb3ZoOWFnQzZ5alcwVDNSaVo1dWxHRmRLRmNMcUxCLWlpaXZVdUU5eXB0YzhqYVBXag?oc=5",
+        "pubDate": "Sun, 13 Dec 2026",
+        "source": "日本経済新聞"
       }
     ],
     "japan_visa": [
-      {
-        "title": "物流・自動車：物流倉庫分野における特定技能外国人・育成就労外国人の受入れについて",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeDNXWE1OVlp0cmFFMjVMSXVPWGJkNWlXdEk4ZFdyZm10LWFLVzViNENoU1EydW82XzE3aVlDenc2bXptd21wMWVwMlBOZlpOUU9TUTFDQ1hETUNtX2wwMWtBZFpiVmFVUGdZa29MUmZtMl9k?oc=5",
-        "pubDate": "Wed, 03 Jun 2026",
-        "source": "国土交通省"
-      },
       {
         "title": "特定技能外国人、熊本県内で活躍中 対象分野を拡大、貴重な戦力に",
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yN1ZDTDQxa0dGLW16UldpNkNYV2NUanJtTnB5Z21xQ2xjd2dJX3F0RDh0am5FRm4wbEZMbUxVTXBYazBWRWVXLUJkUnU3bHRIcU1uNUFIcUwwendDQU1tUGZBam5wZVFOWl9naXBNbDBjVDBf?oc=5",
         "pubDate": "Tue, 08 Dec 2026",
         "source": "にしやま行政書士事務所"
+      },
+      {
+        "title": "【自動車運送業分野】ウズベキスタン共和国内閣府移民庁経由 初の特定技能ドライバー5名、駐日ウズベキスタン共和国大使館に表敬訪問",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5zZnRTdXFfbFVWM3hIMDBJbURUb203d29CSXBEMnhKUDMtMnFRRHk3NzkyY3RnY3pPYV9CMjFES3ZDOWlyWkMwWkloeUJZR2VaTkJsNWY4RTBzVVhmeWtvZEJjM3B6UTVkMVE?oc=5",
+        "pubDate": "Mon, 30 Nov 2026",
+        "source": "PR TIMES"
       },
       {
         "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
@@ -96,10 +96,10 @@
         "source": "中日新聞Web"
       },
       {
-        "title": "飲食店が苦境“在留資格”厳格化で閉店相次ぐ“特定技能”上限で外国人受け入れ停止",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBoUEIweEkwTUlDTFZpbjFGOTdMUEdqdWlvaUhXakh1ZGJUc0xqOWNJdU5mTF9mNkc5b3QtUFV4ZVlvdkJNVTJKOVdia3JpWldIRE5pekc1UW0zb2FuYmM3TGJwY1JESUo0ZFBJaXZnaWQwZw?oc=5",
-        "pubDate": "Sat, 09 May 2026",
-        "source": "テレ朝NEWS"
+        "title": "【自動車運送業分野】特定技能人財の海外育成、2026年11月下旬に法務省出入国在留管理庁・外務省による現地視察",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZRTBZdDJ5Mk5LVDdwSktWaTZWUFNfenp4ZmVaQWREdkRON3JLWFhUYmVTbFEwSXFuZmZEYTZqTWRXTUh1RWxNVTRhZW1hUXNRYkRxaVpybFVNV0poVUhJanBVZlNIbjZr?oc=5",
+        "pubDate": "Thu, 26 Nov 2026",
+        "source": "ニコニコニュース"
       }
     ],
     "global": [
@@ -128,10 +128,10 @@
         "source": "뉴스밸류"
       },
       {
-        "title": "국제통상학과 세특, '무역 이슈 요약'만으론 부족하다… 합격 만드는 탐구의 차이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
-        "pubDate": "Wed, 30 Sep 2026",
-        "source": "에듀진 인터넷 교육신문"
+        "title": "[현장] 이탈리아 프레첼에서 헝가리 벌꿀까지…오감으로 맛본 ‘수입 엑스포 2026’",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12NDI1OHZYbUxhSDUzc0JSU3JnLTFGdkVlMnhSVm1xNDJHYWtlcEc2ckpHejlKaUdxcEdGWDBKU0g3SVFKa3doZVkyVGs4MW55RlROaW1YWVBoWGM?oc=5",
+        "pubDate": "Tue, 23 Jun 2026",
+        "source": "에너지경제신문"
       }
     ]
   }
