@@ -1,12 +1,18 @@
 {
-  "last_updated": "2026-12-14 20:39 KST/JST",
+  "last_updated": "2026-12-16 02:43 KST/JST",
   "fx": {
-    "usd_krw": 1325.31,
-    "usd_jpy": 161.4,
-    "jpy_100_krw": 821.13
+    "usd_krw": 1324.77,
+    "usd_jpy": 161.76,
+    "jpy_100_krw": 818.97
   },
   "news": {
     "logistics": [
+      {
+        "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRFpLcW9FSjY0REM4a3BLRnp2S3NLS3JrRVJRR0ppRkx0UUVFa2FBVGN5SW1MRGRucVJzUE1lTW4xRTlvYlcyTDUzQjhPRWRKTk8tM25MeV85N3lrVGhLVHl4ekp3TXZJRTA0?oc=5",
+        "pubDate": "Tue, 15 Dec 2026",
+        "source": "물류신문"
+      },
       {
         "title": "WTO 균열에 글로벌 물류질서 흔들…‘디지털 관세 장벽’ 비상, 해운·항만 공급망 블록화 덮친다",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHY1OE14SU9TQVBnMGJZZlRsRGlEMzBmUERETGxRNXdLRnlyOTU3LS1NOVdELV9KNTNpek9FVGs5aGhLZnFWSHZhUTBMZEptN1NhM09VWTlKSGdzOUM2cFlOOGxWUlJyaTFZ?oc=5",
@@ -14,22 +20,16 @@
         "source": "해사신문"
       },
       {
-        "title": "美, 철강 파생제품 관세 전면 개편… 물류시장 ‘직격탄’",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB6NTY1TEtHLUotYklRMUZOQ0dBVlNMTFRKdktwV29remZLZEdXZFJMQk4tR1FqaGVDdjliVXpPSUxobjVzWVotV3UzWmxiUFVRQjRjMlJoRjg2MEUzNmJxcnhSaEE0VWt4Sjlz?oc=5",
-        "pubDate": "Wed, 08 Jul 2026",
-        "source": "물류신문"
+        "title": "中, 대미 24% 추가관세·희토류 수출통제 유예 내년 1월까지 연장",
+        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxRU9kc0VvaHBZeHFCZjVjUXR1WTBxMzUwRy05TThiRTVjVEsxSVVaUFZaLTEzcGZDMllGcDJzbFZoS0ZqdWtoLWwzZGhhQmtIQXfSAVNBVV95cUxNcE01MVhPdzhQckxRbnRLUTN3UWljNHFybEZRRGVpNzY4blJWd0dZbTZCUm5KS3ZjYkFCTkxNcEZVaGFoZm56QTl3eTN0OUFPaTBpRQ?oc=5",
+        "pubDate": "Mon, 09 Nov 2026",
+        "source": "서울경제"
       },
       {
         "title": "美中, 무역 휴전 2개월 연장…관세·희토류 수출통제 유예",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTGlqMkQwX0hpZTRPVlFCb3IzblNSenRpRDBIWFp5TzhtOFhxSEdKYUd5YWVMMTBNcnczS19iaG1mYW8wNUVIVEEySlI4OC1ES2ttOGh6NTJQQQ?oc=5",
         "pubDate": "Mon, 09 Nov 2026",
         "source": "한국경제"
-      },
-      {
-        "title": "中, 대미 24% 추가관세·희토류 수출통제 유예 내년 1월까지 연장",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxRU9kc0VvaHBZeHFCZjVjUXR1WTBxMzUwRy05TThiRTVjVEsxSVVaUFZaLTEzcGZDMllGcDJzbFZoS0ZqdWtoLWwzZGhhQmtIQXfSAVNBVV95cUxNcE01MVhPdzhQckxRbnRLUTN3UWljNHFybEZRRGVpNzY4blJWd0dZbTZCUm5KS3ZjYkFCTkxNcEZVaGFoZm56QTl3eTN0OUFPaTBpRQ?oc=5",
-        "pubDate": "Mon, 09 Nov 2026",
-        "source": "서울경제"
       },
       {
         "title": "美·中 무역휴전 2개월 연장…관세·희토류·한화오션 제재 유예 1월까지",
@@ -46,16 +46,10 @@
         "source": "日本経済新聞"
       },
       {
-        "title": "消費税減税に自民党の変質を見る 紡いできた歴代首相への挽歌",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9vRlZZRWV3QW9hemFrRkFrUzR5bV82MDN3bFl4MENGTmhybWpOMkQwbm5jRnJFSW1GOUZYWjExMXBrR2FwMUJrRl93ZUtoa1RLd3ZhY0JZQnZIWWJYTkZDRWc5UGVxS0E4ZFpTTg?oc=5",
+        "title": "春秋（12月15日）「ディグる」政治のわな",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRSmg3SmFudVR4SDhMcjhkZTRXcFZYTnJKY1dzZHdHNVNobDBxVXRobV9Jc29rajR4c1BvWmFWUVdWdGFCZG4wNzZfLUZnVWI3SXRQSDJuZno0a3V6clRBNnl3UUZEdVAzNmhnbQ?oc=5",
         "pubDate": "Mon, 14 Dec 2026",
         "source": "日本経済新聞"
-      },
-      {
-        "title": "【日本株】2027年のカレンダーから読む日本経済、押さえておきたいテーマと関連銘柄",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5UaWJwOXhhSVV1bXpDWXp4M1MwWUpqTzFucm5MQlJfV3R3cXVaRGpDWmZDelRsWmlUYWVwWkYxOVdiV2pWRHI5cWxjOF9LZlZEV3loVdIBV0FVX3lxTFBtVU14Q3I4S2xaYXVOa2g0a1NHYnZaZzhya0xFQU9iRXdTUFFpd1RTNGFxb0ItZS1qODdVUW56dEpIckZjQVBsanlJcW5wcUpkM0dISjdTWQ?oc=5",
-        "pubDate": "Wed, 02 Dec 2026",
-        "source": "マネクリ"
       },
       {
         "title": "イベントカレンダー『各国の主要政治・経済イベント予定』(2026年12月号) | 阿原 健一郎 | 第一ライフ資産運用経済研究所",
@@ -64,18 +58,30 @@
         "source": "第一ライフ資産運用経済研究所"
       },
       {
-        "title": "長期金利2.5%台「骨太ショック」前に 海外勢、高市財政へ懸念後退？",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9ka0RhYXJvN3VvamRZNElvNGpXUGlQRWFSWlp1VGFSaGgwZ1BFQ0VnaXFPb21idko0R2lrb3ZoOWFnQzZ5alcwVDNSaVo1dWxHRmRLRmNMcUxCLWlpaXZVdUU5eXB0YzhqYVBXag?oc=5",
-        "pubDate": "Sun, 13 Dec 2026",
+        "title": "高齢者医療の負担増、28年以降で3段階案 70歳到達後も窓口3割維持",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsOUZoWG1TXzcxSTZka090c1NoS0NKdDNhNjYwUWpweVI2dDZCcGhNR2NMMjh1Nmw2X2hfWXBlOExUaWthUzVWWUdqX094Mmtsc1NxLTI3TWFEOFY5c2Q3MmVaazVmUGl2YThOTQ?oc=5",
+        "pubDate": "Tue, 15 Dec 2026",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "原子力潜水艦",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBLQ3BCall3c0ZVUnhNanVXWXRLdDA4X3ZnZDNRLVNTRjV2NFhPY2lfN01yVV9yYURXS0ZyMnpUQ3N5WHJzbWRxUVJncnFCV2hLTmg1M1N6M0ZsUW4wTDMySkJ0STFOVElqSTlUOA?oc=5",
+        "pubDate": "Tue, 15 Dec 2026",
         "source": "日本経済新聞"
       }
     ],
     "japan_visa": [
       {
-        "title": "特定技能外国人、熊本県内で活躍中 対象分野を拡大、貴重な戦力に",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9yN1ZDTDQxa0dGLW16UldpNkNYV2NUanJtTnB5Z21xQ2xjd2dJX3F0RDh0am5FRm4wbEZMbUxVTXBYazBWRWVXLUJkUnU3bHRIcU1uNUFIcUwwendDQU1tUGZBam5wZVFOWl9naXBNbDBjVDBf?oc=5",
-        "pubDate": "Tue, 08 Dec 2026",
+        "title": "全国で最も在留ネパール人が多い都市「名古屋」 隣町にできたインターナショナルスクールを訪ねると…",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTRFYxN3lNaHlYOG80SVc0VFljTVJWNFlQbS1PNlZocmpfbUg4X3V6TkYwQkNGc04wWk5ZMWlnRzRFeEtpMkp2VTVRMXFtQjhhRjE4cENndTYzZ0NQUWVrOW1renB0RDBseXdNTXhiX3hMUk0?oc=5",
+        "pubDate": "Tue, 15 Dec 2026",
         "source": "にしやま行政書士事務所"
+      },
+      {
+        "title": "定住後押し、資格取得を企業支援 特定技能外国人「介護福祉士」目指し奮闘",
+        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEdG1hWHJ6dHpoUXlMakZvZTdIeGVtZWJib0hUNmF4NEFOMlZsRzgxYWNsRGZtbTBjZ2JBbDAzd2kwQk1vLUtYLUV1YjFKZVZrQUxwUA?oc=5",
+        "pubDate": "Sat, 28 Nov 2026",
+        "source": "中日新聞Web"
       },
       {
         "title": "【自動車運送業分野】ウズベキスタン共和国内閣府移民庁経由 初の特定技能ドライバー5名、駐日ウズベキスタン共和国大使館に表敬訪問",
@@ -84,22 +90,16 @@
         "source": "PR TIMES"
       },
       {
-        "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByN0VnMnh4cmd3VjdEbDh2ZTRGMm0tUmM3d2swdEY5X0Q3UEJ6X25UNXpRaDZfYllMeG9INzdXSVdFNkVHZk9qWGNRQnczVWthek1IU25RUElzZDByVHJJeUxMVQ?oc=5",
-        "pubDate": "Tue, 04 Aug 2026",
-        "source": "時事ドットコム"
-      },
-      {
-        "title": "在留・永住手続き手数料が10月から大幅引き上げ 外国人ら「暮らしていけない」、社員本人分の全額補助に踏み切る企業も",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9fd2RZbVlRMEE2bndGSmNDV21fZTZTTVJiODI4cEtBcmtUOXFpbi0tSHN6RnNJbzFTaW9haWlJSXkwNVpGSEdWbVZ0Vnh5SnhhcUFQMA?oc=5",
-        "pubDate": "Mon, 28 Sep 2026",
-        "source": "中日新聞Web"
+        "title": "特例で日本在留のミャンマー人3万人 「フリータービザ」化に課題",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQ1ZoQktUeFZPekEtd2RpWk4yMFFsLUJzQlFyQWY4OEM2OGpPWUtfRFNSb1U1dGZ6MlZ5SmFzR1dlbDBDb2pVakZnN1JWU3dDeFN6ZUFSZmZZMUFRUTBWTmEydndNYWZZenFRaA?oc=5",
+        "pubDate": "Fri, 23 Oct 2026",
+        "source": "日本経済新聞"
       },
       {
         "title": "【自動車運送業分野】特定技能人財の海外育成、2026年11月下旬に法務省出入国在留管理庁・外務省による現地視察",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBZRTBZdDJ5Mk5LVDdwSktWaTZWUFNfenp4ZmVaQWREdkRON3JLWFhUYmVTbFEwSXFuZmZEYTZqTWRXTUh1RWxNVTRhZW1hUXNRYkRxaVpybFVNV0poVUhJanBVZlNIbjZr?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1BUWVhUlFaajBzTHU3OXg3VHo1N21WQU5faElKaVpmNmo3alVPV2w3V2gyQ0NJQ3ZWdlptemcwYzluQTFBOE5hRDdDWXJodWZHYnM5OGRfS2xiQUZuX3hJU3lMWmlzNU1USUl3M3ByOTNlQQ?oc=5",
         "pubDate": "Thu, 26 Nov 2026",
-        "source": "ニコニコニュース"
+        "source": "Infoseek"
       }
     ],
     "global": [
@@ -122,16 +122,16 @@
         "source": "뉴스핌"
       },
       {
+        "title": "국제통상학과 세특, '무역 이슈 요약'만으론 부족하다… 합격 만드는 탐구의 차이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
+        "pubDate": "Wed, 30 Sep 2026",
+        "source": "에듀진 인터넷 교육신문"
+      },
+      {
         "title": "[심층진단] 美 관세·EU 환경규제·中 수출통제…동시다발 무역장벽, 한국 수출기업의 ‘복합 리스크’ 시대",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11X2pfMng0RFZzaHgzSTlLN2xtdEtnSkhZZDV0TmRyeXNJZ0k3aTYwelN3MU9WUG5oUE9Kdm12T3ZaSU5UOWxOQ0QwWVQzVFpDWTZmbm5qUndxNUxxdjlDLTZHZ0VuMFZPeUE?oc=5",
         "pubDate": "Thu, 23 Jul 2026",
         "source": "뉴스밸류"
-      },
-      {
-        "title": "[현장] 이탈리아 프레첼에서 헝가리 벌꿀까지…오감으로 맛본 ‘수입 엑스포 2026’",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12NDI1OHZYbUxhSDUzc0JSU3JnLTFGdkVlMnhSVm1xNDJHYWtlcEc2ckpHejlKaUdxcEdGWDBKU0g3SVFKa3doZVkyVGs4MW55RlROaW1YWVBoWGM?oc=5",
-        "pubDate": "Tue, 23 Jun 2026",
-        "source": "에너지경제신문"
       }
     ]
   }
