@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-16 19:38 KST/JST",
+  "last_updated": "2026-12-17 12:57 KST/JST",
   "fx": {
-    "usd_krw": 1340.71,
-    "usd_jpy": 161.88,
-    "jpy_100_krw": 828.21
+    "usd_krw": 1353.95,
+    "usd_jpy": 162.11,
+    "jpy_100_krw": 835.2
   },
   "news": {
     "logistics": [
@@ -46,15 +46,9 @@
         "source": "日本経済新聞"
       },
       {
-        "title": "日本株は今、何を織り込んでいるか？",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9sTGl5dnZXN3RrR25fZi1CcWVZMUJmc0w0Rmt2Z0RLUmRKOF9VZ1J5bHcxOFIydmNqOC05a2V2cUxYcjI3WDUzbnl4MkNWWFl4WTlWOQ?oc=5",
+        "title": "16日の高市首相の動静",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MWEd3VFVZdUJ5YmUxa015dVEtR0hQbW5ZNW9LS3pxYzN2TVZvYmgwMUF1ZDNtcXJzWWR5cEdwSFZILUtPVDdvd2VrWHNoMlRtcHFOTk0tT21Ib0xwbFhGdVp5enE5UTBFSXM3NA?oc=5",
         "pubDate": "Wed, 16 Dec 2026",
-        "source": "日経CNBC online"
-      },
-      {
-        "title": "春秋（12月15日）「ディグる」政治のわな",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBRSmg3SmFudVR4SDhMcjhkZTRXcFZYTnJKY1dzZHdHNVNobDBxVXRobV9Jc29rajR4c1BvWmFWUVdWdGFCZG4wNzZfLUZnVWI3SXRQSDJuZno0a3V6clRBNnl3UUZEdVAzNmhnbQ?oc=5",
-        "pubDate": "Mon, 14 Dec 2026",
         "source": "日本経済新聞"
       },
       {
@@ -65,12 +59,24 @@
       },
       {
         "title": "2027年、激動の中国経済を読む",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE15SnVtVnRpT2Z0WXktWXhmdV9DQ2d2clJyYmhsejY1ZWV5d1VydzFGRzgtNHRMSk1rZzIyNXJmekhEX1ZmYTg5QkJVNnhwSXhPN0V5NzZKVXc5ZGhmTnk4dGlpSUxwMVlMbGRQYw?oc=5",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cd25xWldPZ2lKNXZnZlZoMkNoVHhVQmdIZndwaEFNVVY3TTJ4dlVSTW9HN0dNZzhRUWFCU0ZvMzZVTjlNWmVLeE9hYXJDZExjcEgyS08wT0M0UQ?oc=5",
         "pubDate": "Tue, 15 Dec 2026",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "高市早苗首相、米国から帰国 G20サミット終え",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNZTg4X203MlVSaDIyejQ2a3V3Q2k4amhBNXcxV3ZEaTFXVmRwRWJSTmIwVUxPMmxKajM0QkJsNW1rLXZoeDJNSkNwZ1hvZkVpVVl1R3Bxb045cWR6dk4tYml3cVdxdkcwZC0wSw?oc=5",
+        "pubDate": "Wed, 16 Dec 2026",
         "source": "日本経済新聞"
       }
     ],
     "japan_visa": [
+      {
+        "title": "「移民」と日本人 絶対に移民と言ってはいけない国(中)移民と外国人労働者はどう違う 「軍隊」は「自衛隊」に言い換え",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yNXdQamFNLWdtRlRxb0JKakdpTm1jcC1FcHNQNkNZcjZVWUpIdlZ4dVhOQnU5dmdoYS1Kbml4MHZycF8yMnZEdjF4dzQxUm43Ym5VZHEtT1FmM194aWJPMm1CajFGT3pFMEVFajJMN1dIUQ?oc=5",
+        "pubDate": "Wed, 16 Dec 2026",
+        "source": "にしやま行政書士事務所"
+      },
       {
         "title": "定住後押し、資格取得を企業支援 特定技能外国人「介護福祉士」目指し奮闘",
         "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEdG1hWHJ6dHpoUXlMakZvZTdIeGVtZWJib0hUNmF4NEFOMlZsRzgxYWNsRGZtbTBjZ2JBbDAzd2kwQk1vLUtYLUV1YjFKZVZrQUxwUA?oc=5",
@@ -82,12 +88,6 @@
         "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeDNXWE1OVlp0cmFFMjVMSXVPWGJkNWlXdEk4ZFdyZm10LWFLVzViNENoU1EydW82XzE3aVlDenc2bXptd21wMWVwMlBOZlpOUU9TUTFDQ1hETUNtX2wwMWtBZFpiVmFVUGdZa29MUmZtMl9k?oc=5",
         "pubDate": "Wed, 03 Jun 2026",
         "source": "国土交通省"
-      },
-      {
-        "title": "全国で最も在留ネパール人が多い都市「名古屋」 隣町にできたインターナショナルスクールを訪ねると…",
-        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBTRFYxN3lNaHlYOG80SVc0VFljTVJWNFlQbS1PNlZocmpfbUg4X3V6TkYwQkNGc04wWk5ZMWlnRzRFeEtpMkp2VTVRMXFtQjhhRjE4cENndTYzZ0NQUWVrOW1renB0RDBseXdNTXhiX3hMUk0?oc=5",
-        "pubDate": "Tue, 15 Dec 2026",
-        "source": "にしやま行政書士事務所"
       },
       {
         "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
@@ -110,6 +110,12 @@
         "source": "산업종합저널"
       },
       {
+        "title": "[전문가 칼럼] 1,500원 시대…환율이 아닌 ‘신고 시점’을 보라",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMWxGLWtiZWVrR2FmTGYwWWZuOXZDSWJYdGVaLXdEZXduakZmbnNSYnQ5UzdndWdENV9RS1d6bmtYR08wNmYySE5RX25ZNkJoa2hPTzYySVRuTEpjblRhczVuNA?oc=5",
+        "pubDate": "Thu, 16 Apr 2026",
+        "source": "조세금융신문"
+      },
+      {
         "title": "'수출위한 환율 조작 안해, 中 인민銀, 환율정책 입장 밝혀",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tcnplQkpZYTBJZ1dvUWxYY2dFaHdJdG5zRzlMS1JCVGNJMGFOZkpDdTFKY1IwWHlRV3Fia256UE1LdkxZdGJlaXN3MkVELUhuUWVlZkV4SHIwZk4x?oc=5",
         "pubDate": "Fri, 09 Oct 2026",
@@ -120,12 +126,6 @@
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
         "pubDate": "Wed, 30 Sep 2026",
         "source": "에듀진 인터넷 교육신문"
-      },
-      {
-        "title": "인천중기청, “수출자금 조달과 환리스크 관리“ 세미나 개최",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5YT2laMU43ZnNYUmkzX24tbDRtTzcxTExQN2Y5SUQ2S3JQRkVkNkdKNWdIVlpPUjIzZ2NBZ2xWR2RZWmNZTWtOWGY1dElpeW94bW9tN185YTNSYlUzWDZOazBJa0VvZw?oc=5",
-        "pubDate": "Fri, 16 Oct 2026",
-        "source": "한국미디어뉴스"
       },
       {
         "title": "[심층진단] 美 관세·EU 환경규제·中 수출통제…동시다발 무역장벽, 한국 수출기업의 ‘복합 리스크’ 시대",
