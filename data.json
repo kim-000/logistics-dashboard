@@ -1,138 +1,14 @@
 {
-  "last_updated": "2026-12-17 12:57 KST/JST",
+  "last_updated": "2026-12-18 00:30 KST/JST",
   "fx": {
     "usd_krw": 1353.95,
     "usd_jpy": 162.11,
     "jpy_100_krw": 835.2
   },
   "news": {
-    "logistics": [
-      {
-        "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRFpLcW9FSjY0REM4a3BLRnp2S3NLS3JrRVJRR0ppRkx0UUVFa2FBVGN5SW1MRGRucVJzUE1lTW4xRTlvYlcyTDUzQjhPRWRKTk8tM25MeV85N3lrVGhLVHl4ekp3TXZJRTA0?oc=5",
-        "pubDate": "Tue, 15 Dec 2026",
-        "source": "물류신문"
-      },
-      {
-        "title": "WTO 균열에 글로벌 물류질서 흔들…‘디지털 관세 장벽’ 비상, 해운·항만 공급망 블록화 덮친다",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHY1OE14SU9TQVBnMGJZZlRsRGlEMzBmUERETGxRNXdLRnlyOTU3LS1NOVdELV9KNTNpek9FVGs5aGhLZnFWSHZhUTBMZEptN1NhM09VWTlKSGdzOUM2cFlOOGxWUlJyaTFZ?oc=5",
-        "pubDate": "Fri, 08 May 2026",
-        "source": "해사신문"
-      },
-      {
-        "title": "美·中 무역휴전 2개월 연장…관세·희토류·한화오션 제재 유예 1월까지",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
-        "pubDate": "Tue, 10 Nov 2026",
-        "source": "CEO저널"
-      },
-      {
-        "title": "中, 대미 24% 추가관세·희토류 수출통제 유예 내년 1월까지 연장",
-        "link": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBxRU9kc0VvaHBZeHFCZjVjUXR1WTBxMzUwRy05TThiRTVjVEsxSVVaUFZaLTEzcGZDMllGcDJzbFZoS0ZqdWtoLWwzZGhhQmtIQXfSAVNBVV95cUxNcE01MVhPdzhQckxRbnRLUTN3UWljNHFybEZRRGVpNzY4blJWd0dZbTZCUm5KS3ZjYkFCTkxNcEZVaGFoZm56QTl3eTN0OUFPaTBpRQ?oc=5",
-        "pubDate": "Mon, 09 Nov 2026",
-        "source": "서울경제"
-      },
-      {
-        "title": "美中, 무역 휴전 2개월 연장…관세·희토류 수출통제 유예",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTGlqMkQwX0hpZTRPVlFCb3IzblNSenRpRDBIWFp5TzhtOFhxSEdKYUd5YWVMMTBNcnczS19iaG1mYW8wNUVIVEEySlI4OC1ES2ttOGh6NTJQQQ?oc=5",
-        "pubDate": "Mon, 09 Nov 2026",
-        "source": "한국경제"
-      }
-    ],
-    "japan_domestic": [
-      {
-        "title": "［社説］初の消費税減税へ 大局観なき政治は禍根を残す",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUS0tSjhvZXlsRV9SZ3Y3dllELTF3STQxVkwtYWlJRTRXMXN6VERhdlp1VS1LZks2YnJsX1NRWGlZNkVrNDF5UGtodVc3RVhCcUVZTkMzakU1RUJ1V01abV9ESkNLa2thajY2Zw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026",
-        "source": "日本経済新聞"
-      },
-      {
-        "title": "16日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5MWEd3VFVZdUJ5YmUxa015dVEtR0hQbW5ZNW9LS3pxYzN2TVZvYmgwMUF1ZDNtcXJzWWR5cEdwSFZILUtPVDdvd2VrWHNoMlRtcHFOTk0tT21Ib0xwbFhGdVp5enE5UTBFSXM3NA?oc=5",
-        "pubDate": "Wed, 16 Dec 2026",
-        "source": "日本経済新聞"
-      },
-      {
-        "title": "毎日フォーラム・特集：毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOR0l3NnpSYnJrQjQtaFBUUVFfdTRDRHBPR3dRVjdKQWRpdk8xR2x0dlJTU05EazhvMnlqVTJGam5XUjR2UGJUUnhya2RWcHlCYzJmRnl6WWtqYm9ISWxrNVhjdE5PaUxu?oc=5",
-        "pubDate": "Thu, 10 Dec 2026",
-        "source": "毎日新聞"
-      },
-      {
-        "title": "2027年、激動の中国経済を読む",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cd25xWldPZ2lKNXZnZlZoMkNoVHhVQmdIZndwaEFNVVY3TTJ4dlVSTW9HN0dNZzhRUWFCU0ZvMzZVTjlNWmVLeE9hYXJDZExjcEgyS08wT0M0UQ?oc=5",
-        "pubDate": "Tue, 15 Dec 2026",
-        "source": "日本経済新聞"
-      },
-      {
-        "title": "高市早苗首相、米国から帰国 G20サミット終え",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBNZTg4X203MlVSaDIyejQ2a3V3Q2k4amhBNXcxV3ZEaTFXVmRwRWJSTmIwVUxPMmxKajM0QkJsNW1rLXZoeDJNSkNwZ1hvZkVpVVl1R3Bxb045cWR6dk4tYml3cVdxdkcwZC0wSw?oc=5",
-        "pubDate": "Wed, 16 Dec 2026",
-        "source": "日本経済新聞"
-      }
-    ],
-    "japan_visa": [
-      {
-        "title": "「移民」と日本人 絶対に移民と言ってはいけない国(中)移民と外国人労働者はどう違う 「軍隊」は「自衛隊」に言い換え",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yNXdQamFNLWdtRlRxb0JKakdpTm1jcC1FcHNQNkNZcjZVWUpIdlZ4dVhOQnU5dmdoYS1Kbml4MHZycF8yMnZEdjF4dzQxUm43Ym5VZHEtT1FmM194aWJPMm1CajFGT3pFMEVFajJMN1dIUQ?oc=5",
-        "pubDate": "Wed, 16 Dec 2026",
-        "source": "にしやま行政書士事務所"
-      },
-      {
-        "title": "定住後押し、資格取得を企業支援 特定技能外国人「介護福祉士」目指し奮闘",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEdG1hWHJ6dHpoUXlMakZvZTdIeGVtZWJib0hUNmF4NEFOMlZsRzgxYWNsRGZtbTBjZ2JBbDAzd2kwQk1vLUtYLUV1YjFKZVZrQUxwUA?oc=5",
-        "pubDate": "Sat, 28 Nov 2026",
-        "source": "中日新聞Web"
-      },
-      {
-        "title": "物流・自動車：物流倉庫分野における特定技能外国人・育成就労外国人の受入れについて",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeDNXWE1OVlp0cmFFMjVMSXVPWGJkNWlXdEk4ZFdyZm10LWFLVzViNENoU1EydW82XzE3aVlDenc2bXptd21wMWVwMlBOZlpOUU9TUTFDQ1hETUNtX2wwMWtBZFpiVmFVUGdZa29MUmZtMl9k?oc=5",
-        "pubDate": "Wed, 03 Jun 2026",
-        "source": "国土交通省"
-      },
-      {
-        "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByN0VnMnh4cmd3VjdEbDh2ZTRGMm0tUmM3d2swdEY5X0Q3UEJ6X25UNXpRaDZfYllMeG9INzdXSVdFNkVHZk9qWGNRQnczVWthek1IU25RUElzZDByVHJJeUxMVQ?oc=5",
-        "pubDate": "Tue, 04 Aug 2026",
-        "source": "時事ドットコム"
-      },
-      {
-        "title": "特例で日本在留のミャンマー人3万人 「フリータービザ」化に課題",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQ1ZoQktUeFZPekEtd2RpWk4yMFFsLUJzQlFyQWY4OEM2OGpPWUtfRFNSb1U1dGZ6MlZ5SmFzR1dlbDBDb2pVakZnN1JWU3dDeFN6ZUFSZmZZMUFRUTBWTmEydndNYWZZenFRaA?oc=5",
-        "pubDate": "Fri, 23 Oct 2026",
-        "source": "日本経済新聞"
-      }
-    ],
-    "global": [
-      {
-        "title": "[산업종합저널 | INDUSTRY SIGNAL] 외환보유액 4,405억弗 축소 속 대미 수출 쏠림…글로벌 금리·환율 변동성 대응 분수령",
-        "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82S0dkTEVnRG9RcGg3a2tydWhiV1JfQ1B4V3hlYnVUaG1kTG9hODVjVGNQWU9Kaldtc3hzVmtLSEhSeHRtZW9DVjczQmJRLTlUREhz?oc=5",
-        "pubDate": "Wed, 07 Oct 2026",
-        "source": "산업종합저널"
-      },
-      {
-        "title": "[전문가 칼럼] 1,500원 시대…환율이 아닌 ‘신고 시점’을 보라",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMWxGLWtiZWVrR2FmTGYwWWZuOXZDSWJYdGVaLXdEZXduakZmbnNSYnQ5UzdndWdENV9RS1d6bmtYR08wNmYySE5RX25ZNkJoa2hPTzYySVRuTEpjblRhczVuNA?oc=5",
-        "pubDate": "Thu, 16 Apr 2026",
-        "source": "조세금융신문"
-      },
-      {
-        "title": "'수출위한 환율 조작 안해, 中 인민銀, 환율정책 입장 밝혀",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tcnplQkpZYTBJZ1dvUWxYY2dFaHdJdG5zRzlMS1JCVGNJMGFOZkpDdTFKY1IwWHlRV3Fia256UE1LdkxZdGJlaXN3MkVELUhuUWVlZkV4SHIwZk4x?oc=5",
-        "pubDate": "Fri, 09 Oct 2026",
-        "source": "뉴스핌"
-      },
-      {
-        "title": "국제통상학과 세특, '무역 이슈 요약'만으론 부족하다… 합격 만드는 탐구의 차이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
-        "pubDate": "Wed, 30 Sep 2026",
-        "source": "에듀진 인터넷 교육신문"
-      },
-      {
-        "title": "[심층진단] 美 관세·EU 환경규제·中 수출통제…동시다발 무역장벽, 한국 수출기업의 ‘복합 리스크’ 시대",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11X2pfMng0RFZzaHgzSTlLN2xtdEtnSkhZZDV0TmRyeXNJZ0k3aTYwelN3MU9WUG5oUE9Kdm12T3ZaSU5UOWxOQ0QwWVQzVFpDWTZmbm5qUndxNUxxdjlDLTZHZ0VuMFZPeUE?oc=5",
-        "pubDate": "Thu, 23 Jul 2026",
-        "source": "뉴스밸류"
-      }
-    ]
+    "logistics": [],
+    "japan_domestic": [],
+    "japan_visa": [],
+    "global": []
   }
 }
