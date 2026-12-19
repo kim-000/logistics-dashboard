@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-19 12:11 KST/JST",
+  "last_updated": "2026-12-19 23:49 KST/JST",
   "fx": {
     "usd_krw": 1343.96,
     "usd_jpy": 161.7,
@@ -20,6 +20,12 @@
         "source": "이데일리"
       },
       {
+        "title": "WTO 균열에 글로벌 물류질서 흔들…‘디지털 관세 장벽’ 비상, 해운·항만 공급망 블록화 덮친다",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHY1OE14SU9TQVBnMGJZZlRsRGlEMzBmUERETGxRNXdLRnlyOTU3LS1NOVdELV9KNTNpek9FVGs5aGhLZnFWSHZhUTBMZEptN1NhM09VWTlKSGdzOUM2cFlOOGxWUlJyaTFZ?oc=5",
+        "pubDate": "Fri, 08 May 2026",
+        "source": "해사신문"
+      },
+      {
         "title": "美中, 무역 휴전 2개월 연장…관세·희토류 수출통제 유예",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTGlqMkQwX0hpZTRPVlFCb3IzblNSenRpRDBIWFp5TzhtOFhxSEdKYUd5YWVMMTBNcnczS19iaG1mYW8wNUVIVEEySlI4OC1ES2ttOGh6NTJQQQ?oc=5",
         "pubDate": "Mon, 09 Nov 2026",
@@ -30,19 +36,13 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
         "pubDate": "Tue, 10 Nov 2026",
         "source": "CEO저널"
-      },
-      {
-        "title": "민주당 美의회 장악에도 보호무역 지속…KMI “해운 영향 제한적, 불확실성은 확대”",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wQmwyZkxCbEdXTUxIUlM5eUFEODZuVTlwdS12TDIxbGJBaUtEMllSd2RDczZfd21Tc01yRHNmdjVPNUVlUjl6dG83anNWYkJkVll5YUZkcm1RMEdGSTdEaVduNDhKNzFhNDN3?oc=5",
-        "pubDate": "Tue, 10 Nov 2026",
-        "source": "해사신문"
       }
     ],
     "japan_domestic": [
       {
-        "title": "18日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVcFQtd0JEVFNvZklIbVFBUUpMMTZHZU1YVmc1NHFvSGdNNnZfd1VFTU9hYjNrUXkxT1FKMGlhLVVackg1a2lUbXl2S0RFSXlxeW1iN044d09rd0s4ZWVfU3FDQUxxai1sUXJVLQ?oc=5",
-        "pubDate": "Fri, 18 Dec 2026",
+        "title": "19日の高市首相の動静",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4cTRrc0xVU1lMVTM1cFAzUUhQbFhMejlQTHNDTXBkd2pINnZfb3NsdEE0VEI5dm1NWllVd0lYV3dRQlowdi1rVFUxUG1TbUVyUjhFNFVBVzRsbl9QcFNKY2htV3hUTUw2SEVwSA?oc=5",
+        "pubDate": "Sat, 19 Dec 2026",
         "source": "日本経済新聞"
       },
       {
@@ -52,21 +52,21 @@
         "source": "日本経済新聞"
       },
       {
-        "title": "毎日フォーラム・特集：毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOR0l3NnpSYnJrQjQtaFBUUVFfdTRDRHBPR3dRVjdKQWRpdk8xR2x0dlJTU05EazhvMnlqVTJGam5XUjR2UGJUUnhya2RWcHlCYzJmRnl6WWtqYm9ISWxrNVhjdE5PaUxu?oc=5",
-        "pubDate": "Thu, 10 Dec 2026",
-        "source": "毎日新聞"
-      },
-      {
         "title": "ポピュリズムの果て",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00TEl6WExnb0t2NndYdG8tNmNGa2E4ckt5S1NQa1ZrdW5oVkhLclJ4TklHS2htak1tazZVRTBxWEM0Y1pNN1Q3U0R5bHRSQ3JsRVdaZzFnTUEyMFpsVC1tbU1pLU1oWEkwWEo5Nw?oc=5",
         "pubDate": "Fri, 18 Dec 2026",
         "source": "日本経済新聞"
       },
       {
-        "title": "米台首脳対話を封じた極秘親書 葛藤した台湾、翻意迫った日本の重責",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qNFl0R0dtZDRnYnQ0bm5yWDVFMmx4WnNiQ0QteURrdE9QUlBDR256TzVKUlBCRUMyRTctUHRXUGlXcm5EN3ltQll1UGhyWWRFajFpVkVVRkF1eVJoZnlWZkYzMmtWY3R5Tlh5bg?oc=5",
+        "title": "18日の高市首相の動静",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVcFQtd0JEVFNvZklIbVFBUUpMMTZHZU1YVmc1NHFvSGdNNnZfd1VFTU9hYjNrUXkxT1FKMGlhLVVackg1a2lUbXl2S0RFSXlxeW1iN044d09rd0s4ZWVfU3FDQUxxai1sUXJVLQ?oc=5",
         "pubDate": "Fri, 18 Dec 2026",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "危機に向き合う政治とは 財政、災害、そして有事",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB6YXNrZnRsWXdPM2NER3IzRDE4amxBcl9Pb05pWVVWcEN4UHFEQTcyU3ZieTZnb2M0YjR5QXB1YUZ1NVFvcFpid2dENWdJdTd2RTIwNUEzV2RKRmxwaVpLaVlRTEg1aGtrUG5JRw?oc=5",
+        "pubDate": "Sun, 25 Oct 2026",
         "source": "日本経済新聞"
       }
     ],
@@ -104,12 +104,6 @@
     ],
     "global": [
       {
-        "title": "[전문가 칼럼] 1,500원 시대…환율이 아닌 ‘신고 시점’을 보라",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMWxGLWtiZWVrR2FmTGYwWWZuOXZDSWJYdGVaLXdEZXduakZmbnNSYnQ5UzdndWdENV9RS1d6bmtYR08wNmYySE5RX25ZNkJoa2hPTzYySVRuTEpjblRhczVuNA?oc=5",
-        "pubDate": "Thu, 16 Apr 2026",
-        "source": "조세금융신문"
-      },
-      {
         "title": "[산업종합저널 | INDUSTRY SIGNAL] 외환보유액 4,405억弗 축소 속 대미 수출 쏠림…글로벌 금리·환율 변동성 대응 분수령",
         "link": "https://news.google.com/rss/articles/CBMiU0FVX3lxTE82S0dkTEVnRG9RcGg3a2tydWhiV1JfQ1B4V3hlYnVUaG1kTG9hODVjVGNQWU9Kaldtc3hzVmtLSEhSeHRtZW9DVjczQmJRLTlUREhz?oc=5",
         "pubDate": "Wed, 07 Oct 2026",
@@ -122,16 +116,22 @@
         "source": "뉴스핌"
       },
       {
+        "title": "국제통상학과 세특, '무역 이슈 요약'만으론 부족하다… 합격 만드는 탐구의 차이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
+        "pubDate": "Wed, 30 Sep 2026",
+        "source": "에듀진 인터넷 교육신문"
+      },
+      {
         "title": "[심층진단] 美 관세·EU 환경규제·中 수출통제…동시다발 무역장벽, 한국 수출기업의 ‘복합 리스크’ 시대",
         "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11X2pfMng0RFZzaHgzSTlLN2xtdEtnSkhZZDV0TmRyeXNJZ0k3aTYwelN3MU9WUG5oUE9Kdm12T3ZaSU5UOWxOQ0QwWVQzVFpDWTZmbm5qUndxNUxxdjlDLTZHZ0VuMFZPeUE?oc=5",
         "pubDate": "Thu, 23 Jul 2026",
         "source": "뉴스밸류"
       },
       {
-        "title": "국제통상학과 세특, '무역 이슈 요약'만으론 부족하다… 합격 만드는 탐구의 차이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
-        "pubDate": "Wed, 30 Sep 2026",
-        "source": "에듀진 인터넷 교육신문"
+        "title": "[경제포커스] 2026년 경상수지 흑자 상위 10개국…1위 중국, 2위 한국",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFB0bHpYMGVFZXdhTVBwcEd5TnJRM0lMRzI4QTZQMENOWjVrOXRlcHBEaW14eHZiV3dERHd5dzljVjV5d3RIc081RmY4VWxzbHNEeG1uNjU0X0ZkU3pwSTk1RjJFallock5ET2RoaVRB?oc=5",
+        "pubDate": "Wed, 28 Oct 2026",
+        "source": "미디어인뉴스"
       }
     ]
   }
