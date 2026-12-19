@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-19 00:29 KST/JST",
+  "last_updated": "2026-12-19 12:11 KST/JST",
   "fx": {
-    "usd_krw": 1342.95,
-    "usd_jpy": 161.56,
-    "jpy_100_krw": 831.24
+    "usd_krw": 1343.96,
+    "usd_jpy": 161.7,
+    "jpy_100_krw": 831.14
   },
   "news": {
     "logistics": [
@@ -20,12 +20,6 @@
         "source": "이데일리"
       },
       {
-        "title": "WTO 균열에 글로벌 물류질서 흔들…‘디지털 관세 장벽’ 비상, 해운·항만 공급망 블록화 덮친다",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHY1OE14SU9TQVBnMGJZZlRsRGlEMzBmUERETGxRNXdLRnlyOTU3LS1NOVdELV9KNTNpek9FVGs5aGhLZnFWSHZhUTBMZEptN1NhM09VWTlKSGdzOUM2cFlOOGxWUlJyaTFZ?oc=5",
-        "pubDate": "Fri, 08 May 2026",
-        "source": "해사신문"
-      },
-      {
         "title": "美中, 무역 휴전 2개월 연장…관세·희토류 수출통제 유예",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTGlqMkQwX0hpZTRPVlFCb3IzblNSenRpRDBIWFp5TzhtOFhxSEdKYUd5YWVMMTBNcnczS19iaG1mYW8wNUVIVEEySlI4OC1ES2ttOGh6NTJQQQ?oc=5",
         "pubDate": "Mon, 09 Nov 2026",
@@ -36,18 +30,24 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
         "pubDate": "Tue, 10 Nov 2026",
         "source": "CEO저널"
+      },
+      {
+        "title": "민주당 美의회 장악에도 보호무역 지속…KMI “해운 영향 제한적, 불확실성은 확대”",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wQmwyZkxCbEdXTUxIUlM5eUFEODZuVTlwdS12TDIxbGJBaUtEMllSd2RDczZfd21Tc01yRHNmdjVPNUVlUjl6dG83anNWYkJkVll5YUZkcm1RMEdGSTdEaVduNDhKNzFhNDN3?oc=5",
+        "pubDate": "Tue, 10 Nov 2026",
+        "source": "해사신문"
       }
     ],
     "japan_domestic": [
       {
-        "title": "2027年、激動の中国経済を読む",
-        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5Cd25xWldPZ2lKNXZnZlZoMkNoVHhVQmdIZndwaEFNVVY3TTJ4dlVSTW9HN0dNZzhRUWFCU0ZvMzZVTjlNWmVLeE9hYXJDZExjcEgyS08wT0M0UQ?oc=5",
+        "title": "18日の高市首相の動静",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVcFQtd0JEVFNvZklIbVFBUUpMMTZHZU1YVmc1NHFvSGdNNnZfd1VFTU9hYjNrUXkxT1FKMGlhLVVackg1a2lUbXl2S0RFSXlxeW1iN044d09rd0s4ZWVfU3FDQUxxai1sUXJVLQ?oc=5",
         "pubDate": "Fri, 18 Dec 2026",
         "source": "日本経済新聞"
       },
       {
-        "title": "18日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBVcFQtd0JEVFNvZklIbVFBUUpMMTZHZU1YVmc1NHFvSGdNNnZfd1VFTU9hYjNrUXkxT1FKMGlhLVVackg1a2lUbXl2S0RFSXlxeW1iN044d09rd0s4ZWVfU3FDQUxxai1sUXJVLQ?oc=5",
+        "title": "書評『権威主義とは何か』東島雅昌著",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBsQWhibk5idTBSTmZEUnhoaU9oVlJwT1dhNkxjT2F6MW5MMGVORFU0RDdNczNDQ0pJVlVYcHhmX1gzcEhFaEZuTEstdkg3SDBRZWo4cGI4UGJKaXY4aHVsRGFaWDZhb3Y4TW9kcA?oc=5",
         "pubDate": "Fri, 18 Dec 2026",
         "source": "日本経済新聞"
       },
@@ -58,14 +58,14 @@
         "source": "毎日新聞"
       },
       {
-        "title": "日中経済関係の現在：不買運動が吹き荒れた2012年と比べれば影響は軽微",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBFXzNqOHh6Q1ZHdlNtdGlJZWdEUzBPcElfQWxJOXhNeVhBbjVrM1BWUWpmNEU4eHA5c0JCckJVX3hxdFhzbUhiSHVoVVZOZzM3ZXdScw?oc=5",
-        "pubDate": "Wed, 25 Nov 2026",
-        "source": "Nippon.com"
+        "title": "ポピュリズムの果て",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE00TEl6WExnb0t2NndYdG8tNmNGa2E4ckt5S1NQa1ZrdW5oVkhLclJ4TklHS2htak1tazZVRTBxWEM0Y1pNN1Q3U0R5bHRSQ3JsRVdaZzFnTUEyMFpsVC1tbU1pLU1oWEkwWEo5Nw?oc=5",
+        "pubDate": "Fri, 18 Dec 2026",
+        "source": "日本経済新聞"
       },
       {
-        "title": "ブレグジット10年、次は貴族院廃止 英国で続く「取り戻す政治」",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1TelVmY0U1UWhOX3RLd3U1MzNtMndJS3RNS2JTVURORV9rTlBabUNGMzU0aVJQRGtwZkJvMXlvUjhwU2xOTGR3YmpFazJiTzJlc3dCbTNSSTI0eUR6bW1HVm1qSzg4aTdycnpabg?oc=5",
+        "title": "米台首脳対話を封じた極秘親書 葛藤した台湾、翻意迫った日本の重責",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9qNFl0R0dtZDRnYnQ0bm5yWDVFMmx4WnNiQ0QteURrdE9QUlBDR256TzVKUlBCRUMyRTctUHRXUGlXcm5EN3ltQll1UGhyWWRFajFpVkVVRkF1eVJoZnlWZkYzMmtWY3R5Tlh5bg?oc=5",
         "pubDate": "Fri, 18 Dec 2026",
         "source": "日本経済新聞"
       }
@@ -78,15 +78,15 @@
         "source": "中日新聞Web"
       },
       {
-        "title": "「移民」と日本人 絶対に移民と言ってはいけない国(中)移民と外国人労働者はどう違う 「軍隊」は「自衛隊」に言い換え",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yNXdQamFNLWdtRlRxb0JKakdpTm1jcC1FcHNQNkNZcjZVWUpIdlZ4dVhOQnU5dmdoYS1Kbml4MHZycF8yMnZEdjF4dzQxUm43Ym5VZHEtT1FmM194aWJPMm1CajFGT3pFMEVFajJMN1dIUQ?oc=5",
-        "pubDate": "Wed, 16 Dec 2026",
+        "title": "入管政策｜入管・在留関連ニュースアーカイブ｜最新在留資格・入管法の話題を分類表示",
+        "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE4wRmpSTWhXQmZucko0eUg5eXpsSmZ5YnI1TnJkem1fUHhJVWNwWXp6R08zNjY2RjNVSnRsVGlrekRQTnlmUWE2TW10TjAzdVRlM0NGMXhwbmNyRVJ4YUl6MG9WVHd2ZG1WQ0FWMFBfd3hxQWM?oc=5",
+        "pubDate": "Mon, 14 Dec 2026",
         "source": "にしやま行政書士事務所"
       },
       {
-        "title": "特定技能の外国人受け入れ上限、小野田担当相「AIの発達で縮減」",
-        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFB3aGRkbTlrWjdQdmhkOFNzTEREOW1IQ2I3VC1wTUNmZ1hDSk01aGkycFhEd056NGtKMEIxOGN0TUVKUk1nWXNBWnN4aTlDQWNzejVUdFZ0M1E5dmxPVFg3LV9mVDdOMlE?oc=5",
-        "pubDate": "Mon, 02 Nov 2026",
+        "title": "特定技能の外国人、「給食」受け入れを別分野で再開へ 政府が運用案 [外国人政策 高市早苗総理 自民党]",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5VWNJeS1OVkNGTmJDTHNrdWFpNWxoOUw5REJtUlpVR1h2Y3NtRkRpRTRmVm4tbnNlQUFlYndqdzBWbWVZdWZRX2YwVlRMY2Q5VGk4WjlBaHFtNG9kWkJvQUZPbmZSZk0?oc=5",
+        "pubDate": "Mon, 19 Oct 2026",
         "source": "朝日新聞"
       },
       {
