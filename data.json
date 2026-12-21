@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-20 23:58 KST/JST",
+  "last_updated": "2026-12-21 12:13 KST/JST",
   "fx": {
-    "usd_krw": 1342.84,
-    "usd_jpy": 161.71,
-    "jpy_100_krw": 830.4
+    "usd_krw": 1342.24,
+    "usd_jpy": 161.65,
+    "jpy_100_krw": 830.34
   },
   "news": {
     "logistics": [
@@ -40,19 +40,19 @@
     ],
     "japan_domestic": [
       {
-        "title": "年収56万〜480万円に現金給付、反対46%・賛成44% 日経世論調査",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5xZmJIUlFacFlqVmdBZGRJbFNEbm1UTzdkaFZVNWlGc0NxZktkTTg1S3NZSGN1T09ocGpJN0pNalVVbDdTX29aOWhsdEJ0Y3dld2ltSDFLY0V0eXZvTlMtZjRsNlpzY194cGZwZQ?oc=5",
+        "title": "米国経済の強みとリスク要因は？",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1WeXZxMER4c1dIRUNnS0lxckxQazdjaDhuY3JDaVlZdkNtVnRKakVwWTJ1cEtPM0hSY1hyZ1pIMDM5OWhCd1NieFpUUEN1YUdxS1ltYjVVck1JX2dmUE1vNHB5Sk04eEF2MzJkQg?oc=5",
         "pubDate": "Sun, 20 Dec 2026",
         "source": "日本経済新聞"
       },
       {
-        "title": "高市内閣支持率、2ポイント低下の58% 消費税減税「効果ない」64%",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5pekFVODhkUGxLQkR3THFMT01ZVjVzZE9DSXplMGF2T2p5a3N3eTVJVldfZ014RTN6eGhSVnB2cnRJbF9FYl9XZVVOaXBSbnJjeU1nZDZ0WlJELWk5QTlJSXgwc0pVbEpsZXpwMQ?oc=5",
-        "pubDate": "Sun, 20 Dec 2026",
+        "title": "19日の高市首相の動静",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4cTRrc0xVU1lMVTM1cFAzUUhQbFhMejlQTHNDTXBkd2pINnZfb3NsdEE0VEI5dm1NWllVd0lYV3dRQlowdi1rVFUxUG1TbUVyUjhFNFVBVzRsbl9QcFNKY2htV3hUTUw2SEVwSA?oc=5",
+        "pubDate": "Sat, 19 Dec 2026",
         "source": "日本経済新聞"
       },
       {
-        "title": "毎日フォーラム・特集：毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
+        "title": "毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOR0l3NnpSYnJrQjQtaFBUUVFfdTRDRHBPR3dRVjdKQWRpdk8xR2x0dlJTU05EazhvMnlqVTJGam5XUjR2UGJUUnhya2RWcHlCYzJmRnl6WWtqYm9ISWxrNVhjdE5PaUxu?oc=5",
         "pubDate": "Thu, 10 Dec 2026",
         "source": "毎日新聞"
@@ -64,10 +64,10 @@
         "source": "Nippon.com"
       },
       {
-        "title": "19日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA4cTRrc0xVU1lMVTM1cFAzUUhQbFhMejlQTHNDTXBkd2pINnZfb3NsdEE0VEI5dm1NWllVd0lYV3dRQlowdi1rVFUxUG1TbUVyUjhFNFVBVzRsbl9QcFNKY2htV3hUTUw2SEVwSA?oc=5",
-        "pubDate": "Sat, 19 Dec 2026",
-        "source": "日本経済新聞"
+        "title": "高市政権１年、積極財政は何を実現したのか 成長投資の拡大を",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95WmNaNEQxQS12dmp2SDFKQVdoQmlFc0JUdWtSVG05ZEJvSzFrdmZjQkJ1d2w4ZkU5N2dobmx4ZEQxV3VST0Q0a2lQTlBwai11SWFHVlZuM2MzUU1DYzJzaXlvYw?oc=5",
+        "pubDate": "Thu, 12 Nov 2026",
+        "source": "言論NPO"
       }
     ],
     "japan_visa": [
@@ -78,16 +78,16 @@
         "source": "中日新聞Web"
       },
       {
-        "title": "「移民」と日本人 絶対に移民と言ってはいけない国(中)移民と外国人労働者はどう違う 「軍隊」は「自衛隊」に言い換え",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yNXdQamFNLWdtRlRxb0JKakdpTm1jcC1FcHNQNkNZcjZVWUpIdlZ4dVhOQnU5dmdoYS1Kbml4MHZycF8yMnZEdjF4dzQxUm43Ym5VZHEtT1FmM194aWJPMm1CajFGT3pFMEVFajJMN1dIUQ?oc=5",
-        "pubDate": "Wed, 16 Dec 2026",
-        "source": "にしやま行政書士事務所"
-      },
-      {
         "title": "特定技能の外国人、「給食」受け入れを別分野で再開へ 政府が運用案 [外国人政策 高市早苗総理 自民党]",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5VWNJeS1OVkNGTmJDTHNrdWFpNWxoOUw5REJtUlpVR1h2Y3NtRkRpRTRmVm4tbnNlQUFlYndqdzBWbWVZdWZRX2YwVlRMY2Q5VGk4WjlBaHFtNG9kWkJvQUZPbmZSZk0?oc=5",
         "pubDate": "Mon, 19 Oct 2026",
         "source": "朝日新聞"
+      },
+      {
+        "title": "「移民」と日本人 絶対に移民と言ってはいけない国(中)移民と外国人労働者はどう違う 「軍隊」は「自衛隊」に言い換え",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE9yNXdQamFNLWdtRlRxb0JKakdpTm1jcC1FcHNQNkNZcjZVWUpIdlZ4dVhOQnU5dmdoYS1Kbml4MHZycF8yMnZEdjF4dzQxUm43Ym5VZHEtT1FmM194aWJPMm1CajFGT3pFMEVFajJMN1dIUQ?oc=5",
+        "pubDate": "Wed, 16 Dec 2026",
+        "source": "にしやま行政書士事務所"
       },
       {
         "title": "外国人労働者の特定技能１号、給食業務の受け入れ再開へ…「外食」分野から「飲食料品製造」に変更",
@@ -103,6 +103,12 @@
       }
     ],
     "global": [
+      {
+        "title": "“팔아도 남는 게 없다”는 수출 현장…강성호 경기도수출기업협회장의 내년 해법은 [경기인터뷰]",
+        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9RV1hjZ3diUkVDOVVLLWxhZFhxdU95ODFIMFRydUlqY183Yzl0V050dC0yNldPbklTSVJMc0l5ZDRkVVB5U093ZXRjc1FsNGV3MjBIVE5WckJNUU0?oc=5",
+        "pubDate": "Mon, 21 Dec 2026",
+        "source": "경기일보"
+      },
       {
         "title": "[전문가 칼럼] 1,500원 시대…환율이 아닌 ‘신고 시점’을 보라",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMWxGLWtiZWVrR2FmTGYwWWZuOXZDSWJYdGVaLXdEZXduakZmbnNSYnQ5UzdndWdENV9RS1d6bmtYR08wNmYySE5RX25ZNkJoa2hPTzYySVRuTEpjblRhczVuNA?oc=5",
@@ -126,12 +132,6 @@
         "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNMWtSYk5nV2RnMXE2M0U3Q2lGMDNSREtDZnQtd1NKdTdMLXFoQTBBMlNXRTNlSFRUVm1walhqRUJ3R2ZRX1E4VGNqS01JRm10ck1VVGFGZmR1cmdmcVpvbVF4U1p3UHNlRmUwMWx1Wll6RFFwRUI2YlVyYVdaYlV1cTZRd21hbnlMV3ZGRkZMVXBzSHg3OFRfdHdR?oc=5",
         "pubDate": "Tue, 15 Dec 2026",
         "source": "Vietnam.vn"
-      },
-      {
-        "title": "[심층진단] 美 관세·EU 환경규제·中 수출통제…동시다발 무역장벽, 한국 수출기업의 ‘복합 리스크’ 시대",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11X2pfMng0RFZzaHgzSTlLN2xtdEtnSkhZZDV0TmRyeXNJZ0k3aTYwelN3MU9WUG5oUE9Kdm12T3ZaSU5UOWxOQ0QwWVQzVFpDWTZmbm5qUndxNUxxdjlDLTZHZ0VuMFZPeUE?oc=5",
-        "pubDate": "Thu, 23 Jul 2026",
-        "source": "뉴스밸류"
       }
     ]
   }
