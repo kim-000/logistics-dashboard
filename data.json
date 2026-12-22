@@ -1,23 +1,23 @@
 {
-  "last_updated": "2026-12-22 03:25 KST/JST",
+  "last_updated": "2026-12-22 13:54 KST/JST",
   "fx": {
-    "usd_krw": 1342.24,
-    "usd_jpy": 161.65,
-    "jpy_100_krw": 830.34
+    "usd_krw": 1333.08,
+    "usd_jpy": 161.69,
+    "jpy_100_krw": 824.47
   },
   "news": {
     "logistics": [
-      {
-        "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRFpLcW9FSjY0REM4a3BLRnp2S3NLS3JrRVJRR0ppRkx0UUVFa2FBVGN5SW1MRGRucVJzUE1lTW4xRTlvYlcyTDUzQjhPRWRKTk8tM25MeV85N3lrVGhLVHl4ekp3TXZJRTA0?oc=5",
-        "pubDate": "Tue, 15 Dec 2026",
-        "source": "물류신문"
-      },
       {
         "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5",
         "pubDate": "Thu, 17 Dec 2026",
         "source": "이데일리"
+      },
+      {
+        "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRFpLcW9FSjY0REM4a3BLRnp2S3NLS3JrRVJRR0ppRkx0UUVFa2FBVGN5SW1MRGRucVJzUE1lTW4xRTlvYlcyTDUzQjhPRWRKTk8tM25MeV85N3lrVGhLVHl4ekp3TXZJRTA0?oc=5",
+        "pubDate": "Tue, 15 Dec 2026",
+        "source": "물류신문"
       },
       {
         "title": "[지인엽의 법과 경제] 전략산업정책, 보호무역의 귀환이 아니다",
@@ -40,9 +40,9 @@
     ],
     "japan_domestic": [
       {
-        "title": "21日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GbUQ4RlBXeDQtZnl5NHdpcURvY3UydzZ5WU5vdG1HVFBEbE1EX1B6SGlyY3JIbEgzN1RzRlRxWm80MWpQaXBMZTBDN3ZjeUItaWR3VWpGR3puVzlNRXpiWVg1UkMybHB2N3ZfVw?oc=5",
-        "pubDate": "Mon, 21 Dec 2026",
+        "title": "高市政権の2026年を総括、消費税から安保まで どうなる27年",
+        "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1zaGNCNVR1VkwySUcweEtqT3RQRHpNVnJtZzM0ZDR6UnVfRUlvWFhWbEFzWHFrd2pnc3RxZ0hxeGlLalc3ZGNmRHZVSldMWFhTRzZJNjBLcUZMZw?oc=5",
+        "pubDate": "Tue, 22 Dec 2026",
         "source": "日本経済新聞"
       },
       {
@@ -52,30 +52,30 @@
         "source": "日本経済新聞"
       },
       {
-        "title": "毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOR0l3NnpSYnJrQjQtaFBUUVFfdTRDRHBPR3dRVjdKQWRpdk8xR2x0dlJTU05EazhvMnlqVTJGam5XUjR2UGJUUnhya2RWcHlCYzJmRnl6WWtqYm9ISWxrNVhjdE5PaUxu?oc=5",
-        "pubDate": "Thu, 10 Dec 2026",
-        "source": "毎日新聞"
-      },
-      {
-        "title": "『通貨に信用を刻印する』が第1位に 週刊東洋経済「2026ベスト経済書」",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1YeFZINzZaVlB2UXM1YzRtV0V5a0YyNm9MZFFreFg1RkpYdVluMmgzTWFYdnJjWmsyNVFGSlVZSmE3ZWRTMmE4TzI3UXlValA3TkVxd3JicnpaY25vaENJcU9hZGhqSTBtQ21xVg?oc=5",
+        "title": "21日の高市首相の動静",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GbUQ4RlBXeDQtZnl5NHdpcURvY3UydzZ5WU5vdG1HVFBEbE1EX1B6SGlyY3JIbEgzN1RzRlRxWm80MWpQaXBMZTBDN3ZjeUItaWR3VWpGR3puVzlNRXpiWVg1UkMybHB2N3ZfVw?oc=5",
         "pubDate": "Mon, 21 Dec 2026",
-        "source": "日経BOOKプラス"
+        "source": "日本経済新聞"
       },
       {
-        "title": "外国の政治介入に歯止め、ロビー活動に届け出義務 有識者会議が提言",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5tM1pjR2ZRTHFVSzhESmNJeU54R3d2ajBNLUsyb0tWcVpXM1B0MmdIZ2NQeUtSNUlLdlVoSVEydXZqdG1SQUt4RUhQb1h4c1k2YktmdXBhSUc0Z3haZkt5elZKbnJnRFd5MGYxNA?oc=5",
+        "title": "[FT]米政治で素通りされるX世代 大統領輩出の期待薄",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0YzMzNmxqblNEeHg2bUFBWWQyYnBYWFhRbmcwYm9TRjRSbGx3QnRQRHFfMzVZVndxRHNIZXAzbkxHLVVPcENiMWNYYkZZQndZbG9mSHloaHQ3N3VVanplYmRzQ2pPX3BhbG9sSg?oc=5",
+        "pubDate": "Sat, 19 Dec 2026",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "トルコ大統領、欧州のEV優遇「政治的判断」 競争力低下に危機感",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYVZ1OEticDJ0Si1SS0VEZHBhb1RrMUpvSXZDNHRjR29OMTY5czM2azVtRUktcmUyWVhqU1h5WWw2SnJmR3R0WmRmeWdKR2l1NjJFSnoxOEcySU1OYnA5a3VsY0pGQVB2LTZLdA?oc=5",
         "pubDate": "Mon, 21 Dec 2026",
         "source": "日本経済新聞"
       }
     ],
     "japan_visa": [
       {
-        "title": "定住後押し、資格取得を企業支援 特定技能外国人「介護福祉士」目指し奮闘",
-        "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBEdG1hWHJ6dHpoUXlMakZvZTdIeGVtZWJib0hUNmF4NEFOMlZsRzgxYWNsRGZtbTBjZ2JBbDAzd2kwQk1vLUtYLUV1YjFKZVZrQUxwUA?oc=5",
-        "pubDate": "Sat, 28 Nov 2026",
-        "source": "中日新聞Web"
+        "title": "特定技能・育成就労、運用見直し 給食業の受け入れ再開へ",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRjMzRGhISXlueWM4bTBmTTkteFBLZzNyWW5PMDh2T3EzMGVkX2tLQ0lYWExRbE16RU1uX1h0Y2RLWG5oSGdNeHNOa3ctLVpkNDdZdHplUFIxS1BNcnRhdVRJNV9LaWhqR1RaQjN5RWswMXQ5TFF2MFhCOTJjMU1vdw?oc=5",
+        "pubDate": "Mon, 14 Dec 2026",
+        "source": "時事ドットコム"
       },
       {
         "title": "特定技能の外国人、「給食」受け入れを別分野で再開へ 政府が運用案 [外国人政策 高市早苗総理 自民党]",
@@ -122,16 +122,16 @@
         "source": "산업종합저널"
       },
       {
+        "title": "[심층진단] 美 관세·EU 환경규제·中 수출통제…동시다발 무역장벽, 한국 수출기업의 ‘복합 리스크’ 시대",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11X2pfMng0RFZzaHgzSTlLN2xtdEtnSkhZZDV0TmRyeXNJZ0k3aTYwelN3MU9WUG5oUE9Kdm12T3ZaSU5UOWxOQ0QwWVQzVFpDWTZmbm5qUndxNUxxdjlDLTZHZ0VuMFZPeUE?oc=5",
+        "pubDate": "Thu, 23 Jul 2026",
+        "source": "뉴스밸류"
+      },
+      {
         "title": "'수출위한 환율 조작 안해, 中 인민銀, 환율정책 입장 밝혀",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tcnplQkpZYTBJZ1dvUWxYY2dFaHdJdG5zRzlMS1JCVGNJMGFOZkpDdTFKY1IwWHlRV3Fia256UE1LdkxZdGJlaXN3MkVELUhuUWVlZkV4SHIwZk4x?oc=5",
         "pubDate": "Fri, 09 Oct 2026",
         "source": "뉴스핌"
-      },
-      {
-        "title": "국제통상학과 세특, '무역 이슈 요약'만으론 부족하다… 합격 만드는 탐구의 차이",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
-        "pubDate": "Wed, 30 Sep 2026",
-        "source": "에듀진 인터넷 교육신문"
       }
     ]
   }
