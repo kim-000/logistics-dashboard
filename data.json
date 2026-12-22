@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-22 13:54 KST/JST",
+  "last_updated": "2026-12-23 01:20 KST/JST",
   "fx": {
     "usd_krw": 1333.08,
     "usd_jpy": 161.69,
@@ -8,16 +8,16 @@
   "news": {
     "logistics": [
       {
-        "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5",
-        "pubDate": "Thu, 17 Dec 2026",
-        "source": "이데일리"
-      },
-      {
         "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRFpLcW9FSjY0REM4a3BLRnp2S3NLS3JrRVJRR0ppRkx0UUVFa2FBVGN5SW1MRGRucVJzUE1lTW4xRTlvYlcyTDUzQjhPRWRKTk8tM25MeV85N3lrVGhLVHl4ekp3TXZJRTA0?oc=5",
         "pubDate": "Tue, 15 Dec 2026",
         "source": "물류신문"
+      },
+      {
+        "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5",
+        "pubDate": "Thu, 17 Dec 2026",
+        "source": "이데일리"
       },
       {
         "title": "[지인엽의 법과 경제] 전략산업정책, 보호무역의 귀환이 아니다",
@@ -46,37 +46,31 @@
         "source": "日本経済新聞"
       },
       {
+        "title": "春秋（12月23日）樋口陽一さんの砥石",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1XMFhzMnBlYmFodUJTUmM1cDFQM3lOQ1hickFIREE3LVNhVjFCQ095a2dvOFpkR0R6dWo3dGFiS2dkRWJ4cjFoR2dKbHlVbHlsaGZSVVQwRlotS1BfWXlWdmVZdk5QbjZ1UmloTA?oc=5",
+        "pubDate": "Tue, 22 Dec 2026",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOR0l3NnpSYnJrQjQtaFBUUVFfdTRDRHBPR3dRVjdKQWRpdk8xR2x0dlJTU05EazhvMnlqVTJGam5XUjR2UGJUUnhya2RWcHlCYzJmRnl6WWtqYm9ISWxrNVhjdE5PaUxu?oc=5",
+        "pubDate": "Thu, 10 Dec 2026",
+        "source": "毎日新聞"
+      },
+      {
         "title": "関西財界訪中団、中国・何立峰副首相と面会 経済交流の改善求める",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE42eXVlT3UzdTdHTGQzWDdTLXdObEQ2ZW5BdHJaT1QxcFN3YnlZUkVwYTZLNGlhSVBqbThUNV9xSXU4N3ktUDFqQWJYR2FPaWJ1Xzh6QkVWSVpYY0t2aDE5UFRMRmJmWWFBSzAyeA?oc=5",
         "pubDate": "Mon, 21 Dec 2026",
         "source": "日本経済新聞"
       },
       {
-        "title": "21日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5GbUQ4RlBXeDQtZnl5NHdpcURvY3UydzZ5WU5vdG1HVFBEbE1EX1B6SGlyY3JIbEgzN1RzRlRxWm80MWpQaXBMZTBDN3ZjeUItaWR3VWpGR3puVzlNRXpiWVg1UkMybHB2N3ZfVw?oc=5",
-        "pubDate": "Mon, 21 Dec 2026",
-        "source": "日本経済新聞"
-      },
-      {
-        "title": "[FT]米政治で素通りされるX世代 大統領輩出の期待薄",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFB0YzMzNmxqblNEeHg2bUFBWWQyYnBYWFhRbmcwYm9TRjRSbGx3QnRQRHFfMzVZVndxRHNIZXAzbkxHLVVPcENiMWNYYkZZQndZbG9mSHloaHQ3N3VVanplYmRzQ2pPX3BhbG9sSg?oc=5",
-        "pubDate": "Sat, 19 Dec 2026",
-        "source": "日本経済新聞"
-      },
-      {
-        "title": "トルコ大統領、欧州のEV優遇「政治的判断」 競争力低下に危機感",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBuYVZ1OEticDJ0Si1SS0VEZHBhb1RrMUpvSXZDNHRjR29OMTY5czM2azVtRUktcmUyWVhqU1h5WWw2SnJmR3R0WmRmeWdKR2l1NjJFSnoxOEcySU1OYnA5a3VsY0pGQVB2LTZLdA?oc=5",
-        "pubDate": "Mon, 21 Dec 2026",
+        "title": "関文科相、政治資金問題「深く反省」 野党引き続き辞任要求",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE4wcVlNSDZ4Y29Fb1VTMVNXSHk5NXh0c1NtN2ZJOGFFQlMyY1dwcDBTR3dhRXh6dTZqQ2xRSFVQdFdHMF9JSER5RzhGUENTdVJ3MXd3NEhocFdneTc5eTZxek4yRzhzUVZ2TkpLZg?oc=5",
+        "pubDate": "Tue, 22 Dec 2026",
         "source": "日本経済新聞"
       }
     ],
     "japan_visa": [
-      {
-        "title": "特定技能・育成就労、運用見直し 給食業の受け入れ再開へ",
-        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRjMzRGhISXlueWM4bTBmTTkteFBLZzNyWW5PMDh2T3EzMGVkX2tLQ0lYWExRbE16RU1uX1h0Y2RLWG5oSGdNeHNOa3ctLVpkNDdZdHplUFIxS1BNcnRhdVRJNV9LaWhqR1RaQjN5RWswMXQ5TFF2MFhCOTJjMU1vdw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026",
-        "source": "時事ドットコム"
-      },
       {
         "title": "特定技能の外国人、「給食」受け入れを別分野で再開へ 政府が運用案 [外国人政策 高市早苗総理 自民党]",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5VWNJeS1OVkNGTmJDTHNrdWFpNWxoOUw5REJtUlpVR1h2Y3NtRkRpRTRmVm4tbnNlQUFlYndqdzBWbWVZdWZRX2YwVlRMY2Q5VGk4WjlBaHFtNG9kWkJvQUZPbmZSZk0?oc=5",
@@ -100,6 +94,12 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQ1ZoQktUeFZPekEtd2RpWk4yMFFsLUJzQlFyQWY4OEM2OGpPWUtfRFNSb1U1dGZ6MlZ5SmFzR1dlbDBDb2pVakZnN1JWU3dDeFN6ZUFSZmZZMUFRUTBWTmEydndNYWZZenFRaA?oc=5",
         "pubDate": "Fri, 23 Oct 2026",
         "source": "日本経済新聞"
+      },
+      {
+        "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByN0VnMnh4cmd3VjdEbDh2ZTRGMm0tUmM3d2swdEY5X0Q3UEJ6X25UNXpRaDZfYllMeG9INzdXSVdFNkVHZk9qWGNRQnczVWthek1IU25RUElzZDByVHJJeUxMVQ?oc=5",
+        "pubDate": "Tue, 04 Aug 2026",
+        "source": "時事ドットコム"
       }
     ],
     "global": [
