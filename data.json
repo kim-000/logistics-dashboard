@@ -1,18 +1,12 @@
 {
-  "last_updated": "2026-12-25 01:00 KST/JST",
+  "last_updated": "2026-12-25 12:55 KST/JST",
   "fx": {
-    "usd_krw": 1338.19,
-    "usd_jpy": 161.81,
-    "jpy_100_krw": 827.01
+    "usd_krw": 1334.69,
+    "usd_jpy": 161.93,
+    "jpy_100_krw": 824.24
   },
   "news": {
     "logistics": [
-      {
-        "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRFpLcW9FSjY0REM4a3BLRnp2S3NLS3JrRVJRR0ppRkx0UUVFa2FBVGN5SW1MRGRucVJzUE1lTW4xRTlvYlcyTDUzQjhPRWRKTk8tM25MeV85N3lrVGhLVHl4ekp3TXZJRTA0?oc=5",
-        "pubDate": "Tue, 15 Dec 2026",
-        "source": "물류신문"
-      },
       {
         "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
         "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5",
@@ -36,9 +30,21 @@
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTGlqMkQwX0hpZTRPVlFCb3IzblNSenRpRDBIWFp5TzhtOFhxSEdKYUd5YWVMMTBNcnczS19iaG1mYW8wNUVIVEEySlI4OC1ES2ttOGh6NTJQQQ?oc=5",
         "pubDate": "Mon, 09 Nov 2026",
         "source": "한국경제"
+      },
+      {
+        "title": "美·中 무역휴전 2개월 연장…관세·희토류·한화오션 제재 유예 1월까지",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
+        "pubDate": "Tue, 10 Nov 2026",
+        "source": "CEO저널"
       }
     ],
     "japan_domestic": [
+      {
+        "title": "「ボーナス」に甘える政治のリスク 2030年代の難題に備えを",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtbnV4eFFGdUd6QlpUUnZaSllYdHRFSlpXdkxFS1Y0TXREeGFLZDFwR0JiQUNTTnF3eEl4LXlZdmU4alc3Y3RwcDdsRzEzMEpEZmpjSU5yS0V4c2lwVVFNQWVJbEVjcTdGb3JUNQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026",
+        "source": "日本経済新聞"
+      },
       {
         "title": "経済協力求める日本に対し、中国副首相「経済と政治は無関係ではない」（ハンギョレ新聞）",
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmOUl2WnJFT1hobVd1MzZmRlBmS2V4SGVvWXFYR2NDbHQ0OVR3N0dhN0pZb0ZzRGVhUGkyM09wY0liVHdpMjRvbXdPZFliMzF0ZEo2ZmJDQUZMbnVBR1dtdk1McDBmNnB1a2F2UG9tcHMtLUtUOXdvMFNyRGtsOWs?oc=5",
@@ -46,27 +52,21 @@
         "source": "Yahoo!ニュース"
       },
       {
-        "title": "高市政権の2026年を総括、消費税から安保まで どうなる27年",
-        "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9JZVRtNTFvbE0yWTI2UVU3V0M2RlBGWmlSeG4zN25lcDFmRzMyclZpZll0eEdIV3BZc1VyOGlTZjJlYVVHdmM2bWhzQ1FuRFZIX1QzR3NwV0tudkU?oc=5",
-        "pubDate": "Thu, 24 Dec 2026",
-        "source": "日本経済新聞"
-      },
-      {
-        "title": "【ハイブリッド開催】 NIKKEI GX会議 シンポジウム －GXで切り拓く、日本の成長と世界の未来－",
-        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1MNzVkMEZGcXZMVl9lcU1CemJLUjhjc3NLb0FydGJ5V3BWN2Y4Q2tHSEYtTUstdEp6UEp4dmQ5MXRkM1cyUW01UVFB?oc=5",
-        "pubDate": "Thu, 24 Dec 2026",
+        "title": "日経フォーラム「アジアの未来」セミナー「日本経済新聞のベテラン編集委員が展望する2027年のアジア」",
+        "link": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE1LYnhyWGhEMFFaT2tDa2RJdVZMYmUxX044bmNvZ3h2eHMwdjF4cHJIX2w4SVZpZW14eWhYdUYzVEkwa1V6T01sSFBn?oc=5",
+        "pubDate": "Wed, 23 Dec 2026",
         "source": "日経イベント＆セミナー"
       },
       {
-        "title": "24日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1MLUQ2WDJWM1lkd2JVbFRPVFUyaXNUcDllTlBfZE5SLXB4cVNlNDJsRGJ3a09kaGkwcG1jN213S25FbDZOaDRXTmdGakEtWkFaWjh2eFFuc1BRNmtORzBOejZFSmEydkhkUXZMRg?oc=5",
+        "title": "北朝鮮の体制崩壊論を覆した78年間の「戦中」 金正恩政治は15年に",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1DWUdIbkNKVzl4N29wUWRpT255c2phUUpMLVJwVzBpQjcyaDVha1NTazBTTlYwc1plaUlYTzdLUjRsU0twSEJubWJnM2xfNW40N2cwZzA4VEk0SUFvTDZKWllIeXJoazd1X3p6cQ?oc=5",
         "pubDate": "Thu, 24 Dec 2026",
         "source": "日本経済新聞"
       },
       {
-        "title": "安定装う「大国政治」の罪 2027年、日本は秩序回復と同盟強化へ行動を",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xNTZ4Mk1WZlVDT1h1ZEVTY0NtVEtSZGQ1ODlVY2wzeEVwcGEwUWFYR1lPSW9QdXU3SWxkRE40SVd1RkpNVEU1ZDBaYkFEdUYtVDhxZHY2UmdiRHN6LXo0ajgxNUFyclJmOXBhSg?oc=5",
-        "pubDate": "Tue, 22 Dec 2026",
+        "title": "自民と維新、政治資金の第三者委員会設置へ 受け手・上限規制を議論",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA3UTE0bXBEcHNIUWhnMW4xenlyc3NPdVBpOHZVYXlKZGk0eG11bFZRRmk3MmZNWGk3YU9LXzZUMzZMd1NJWHBJSFp0azRkYVNTWXhFbVdvSzFrcnlNY003UlVCX0dZa1dtZ1VoeQ?oc=5",
+        "pubDate": "Thu, 24 Dec 2026",
         "source": "日本経済新聞"
       }
     ],
@@ -84,16 +84,16 @@
         "source": "朝日新聞"
       },
       {
+        "title": "【特定技能・自社支援】「Shienmee」が大型アップデート ビザ申請書類の自動作成と「やることナビゲーション」を搭載",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbHhzcEtQY2pfMk9ua3RyOTVzWVNWM18xNVNLVWlCLXNGNWRROEx1TjBBcFl0cDJRSmxpTHhpeWJTZmdkVUE4NHpodmVDU3pwaXptdnVXc0duSm0yNUNWbm1yUVV0Sy1DNURR?oc=5",
+        "pubDate": "Fri, 27 Nov 2026",
+        "source": "PR TIMES"
+      },
+      {
         "title": "外国人労働者の特定技能１号、給食業務の受け入れ再開へ…「外食」分野から「飲食料品製造」に変更",
         "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZdGZab3FJOEV2NTJRMzhPc0hpc1NyT1h1YXh0MV9peXpNSU15a0RPOWFpck5WWE83UTVudVh4Znk2VmsxZTVWOW5sOEYwamRZbzlLTUdld3NtUm9zTVJocnRsQW1jZw?oc=5",
         "pubDate": "Mon, 19 Oct 2026",
         "source": "読売新聞"
-      },
-      {
-        "title": "カテゴリー審査資料の取扱いについて",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QV0RHMk9yTjlFemJiYjNlaHd4RVBlaWFVeGh3QlRZRW93dTBJU3BidjViSGowMXhleXplcTRTNFM5TDdLNGtsdGpqLVVtdDQyUzJUNXJ0Qm9iS3gtbUVnRmlpVGNvMWZhSXNvampYNVIwTEk4?oc=5",
-        "pubDate": "Tue, 15 Dec 2026",
-        "source": "にしやま行政書士事務所"
       },
       {
         "title": "特例で日本在留のミャンマー人3万人 「フリータービザ」化に課題",
@@ -122,16 +122,16 @@
         "source": "산업종합저널"
       },
       {
-        "title": "[T나는 경제] 수출 호황에 달러 넘치는데 환율 왜 오르나…달라진 외환시장 공식",
-        "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1CT01Kd1BRRXRrV0xxOU9lX2FwU1hUOUtYZ3RGam5ZRzVxLU5saWh3bWtYdWRFY3hGb3dWMFNQRXMxTVZFZ2cyM2d2dXo1TWwzdmhUMjJJLTNreUxDRTdZQg?oc=5",
-        "pubDate": "Wed, 10 Jun 2026",
-        "source": "티제이비"
-      },
-      {
         "title": "'수출위한 환율 조작 안해, 中 인민銀, 환율정책 입장 밝혀",
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tcnplQkpZYTBJZ1dvUWxYY2dFaHdJdG5zRzlMS1JCVGNJMGFOZkpDdTFKY1IwWHlRV3Fia256UE1LdkxZdGJlaXN3MkVELUhuUWVlZkV4SHIwZk4x?oc=5",
         "pubDate": "Fri, 09 Oct 2026",
         "source": "뉴스핌"
+      },
+      {
+        "title": "[심층진단] 美 관세·EU 환경규제·中 수출통제…동시다발 무역장벽, 한국 수출기업의 ‘복합 리스크’ 시대",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11X2pfMng0RFZzaHgzSTlLN2xtdEtnSkhZZDV0TmRyeXNJZ0k3aTYwelN3MU9WUG5oUE9Kdm12T3ZaSU5UOWxOQ0QwWVQzVFpDWTZmbm5qUndxNUxxdjlDLTZHZ0VuMFZPeUE?oc=5",
+        "pubDate": "Thu, 23 Jul 2026",
+        "source": "뉴스밸류"
       }
     ]
   }
