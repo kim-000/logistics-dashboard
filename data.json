@@ -1,9 +1,9 @@
 {
-  "last_updated": "2026-12-26 01:07 KST/JST",
+  "last_updated": "2026-12-26 12:53 KST/JST",
   "fx": {
-    "usd_krw": 1334.69,
-    "usd_jpy": 161.93,
-    "jpy_100_krw": 824.24
+    "usd_krw": 1335.39,
+    "usd_jpy": 161.89,
+    "jpy_100_krw": 824.87
   },
   "news": {
     "logistics": [
@@ -20,16 +20,16 @@
         "source": "해사신문"
       },
       {
+        "title": "미중 무역휴전 연장되나…1월 10일 만료, 관세·희토류 향방은",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5VFJ5dktDVjhCYmtFT1g3clk2aXhOcC0tdDJVRmUzY3p2UnlYdThwc3hFTUl3VTVOQlFZOGZ3WTZUa0FPWkZWTDFjRDJ1b1R6QkEyT0U3NUU1Sl9BaXpTMlRNOW5CYU1CY3NvR000YWpoQQ?oc=5",
+        "pubDate": "Thu, 17 Dec 2026",
+        "source": "톱스타뉴스"
+      },
+      {
         "title": "[지인엽의 법과 경제] 전략산업정책, 보호무역의 귀환이 아니다",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DNDVkaUg5cmJmZkNRLW52a1JROHp6NHlFazFyaEYtM05hemdvcFNvMWVDUHhlX285MklTQ19SVnNDa1RuUFpSaENUTXF1Wl9VU1BKYlQtcE5UdldfMXlsWFFacmdRX1hnTG5OZ0VR?oc=5",
         "pubDate": "Tue, 08 Dec 2026",
         "source": "아시아투데이"
-      },
-      {
-        "title": "“미 중간선거 後 국내 해운물류 단기영향 ‘제한적’”",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tWXRqbkZ0N3UxblBpVmlodVk1N2tXWnVOLXo0SHdNTHZvNWtMTmdRclU3bDh4REt2bGJ3XzRid2RuMV8zNkgtdnJ2cUdnVzN0OUlreFktYThaeTAwbHdaa2R0aGxLTnp2V1JWdjZQSXlkaXIxc09pdUpn?oc=5",
-        "pubDate": "Wed, 11 Nov 2026",
-        "source": "해양한국"
       },
       {
         "title": "美中, 무역 휴전 2개월 연장…관세·희토류 수출통제 유예",
@@ -40,16 +40,16 @@
     ],
     "japan_domestic": [
       {
-        "title": "経済協力求める日本に対し、中国副首相「経済と政治は無関係ではない」（ハンギョレ新聞）",
-        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmOUl2WnJFT1hobVd1MzZmRlBmS2V4SGVvWXFYR2NDbHQ0OVR3N0dhN0pZb0ZzRGVhUGkyM09wY0liVHdpMjRvbXdPZFliMzF0ZEo2ZmJDQUZMbnVBR1dtdk1McDBmNnB1a2F2UG9tcHMtLUtUOXdvMFNyRGtsOWs?oc=5",
-        "pubDate": "Wed, 23 Dec 2026",
-        "source": "Yahoo!ニュース"
-      },
-      {
         "title": "「ボーナス」に甘える政治のリスク 2030年代の難題に備えを",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtbnV4eFFGdUd6QlpUUnZaSllYdHRFSlpXdkxFS1Y0TXREeGFLZDFwR0JiQUNTTnF3eEl4LXlZdmU4alc3Y3RwcDdsRzEzMEpEZmpjSU5yS0V4c2lwVVFNQWVJbEVjcTdGb3JUNQ?oc=5",
         "pubDate": "Thu, 24 Dec 2026",
         "source": "日本経済新聞"
+      },
+      {
+        "title": "経済協力求める日本に対し、中国副首相「経済と政治は無関係ではない」（ハンギョレ新聞）",
+        "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmOUl2WnJFT1hobVd1MzZmRlBmS2V4SGVvWXFYR2NDbHQ0OVR3N0dhN0pZb0ZzRGVhUGkyM09wY0liVHdpMjRvbXdPZFliMzF0ZEo2ZmJDQUZMbnVBR1dtdk1McDBmNnB1a2F2UG9tcHMtLUtUOXdvMFNyRGtsOWs?oc=5",
+        "pubDate": "Wed, 23 Dec 2026",
+        "source": "Yahoo!ニュース"
       },
       {
         "title": "日経フォーラム「アジアの未来」セミナー「日本経済新聞のベテラン編集委員が展望する2027年のアジア」",
@@ -58,8 +58,8 @@
         "source": "日経イベント＆セミナー"
       },
       {
-        "title": "小野田紀美経済安保相、「適切ではなかった」 公務で親族と万博訪問",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1OQmxlT2NoU3lyQ2ZqOWQyYktEQ2JqVVJTUXlOMnVsVDRrZTViX0s4TUx5Yl9sS1BlNXcwRjVWTHE5aTZyUlAwdXJGamMzS1hoMVhxUG1panRFcThVS2hNZHRjQ3BWY2dqdWU2VA?oc=5",
+        "title": "【”医療崩壊の経済学”や”日本経済を診る”】2026年の経済図書、エコノミストが選ぶベスト10",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5raG45UzVRQ0UwOWFBWS1tSU16SEFKV04xSlBVU283S1R1Mnd5Qm1WOThqZk1fbElwbExZYXZMZThrOGROSnFHUTdHZ2pVWG92TndYQjlYSktzZXV0X2x1bHVJM0RJdEJvR0l6Tw?oc=5",
         "pubDate": "Fri, 25 Dec 2026",
         "source": "日本経済新聞"
       },
@@ -72,16 +72,16 @@
     ],
     "japan_visa": [
       {
-        "title": "【特定技能・自社支援】「Shienmee」が大型アップデート ビザ申請書類の自動作成と「やることナビゲーション」を搭載",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbHhzcEtQY2pfMk9ua3RyOTVzWVNWM18xNVNLVWlCLXNGNWRROEx1TjBBcFl0cDJRSmxpTHhpeWJTZmdkVUE4NHpodmVDU3pwaXptdnVXc0duSm0yNUNWbm1yUVV0Sy1DNURR?oc=5",
-        "pubDate": "Fri, 27 Nov 2026",
-        "source": "PR TIMES"
-      },
-      {
         "title": "特定技能の外国人、「給食」受け入れを別分野で再開へ 政府が運用案 [外国人政策 高市早苗総理 自民党]",
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTFA5VWNJeS1OVkNGTmJDTHNrdWFpNWxoOUw5REJtUlpVR1h2Y3NtRkRpRTRmVm4tbnNlQUFlYndqdzBWbWVZdWZRX2YwVlRMY2Q5VGk4WjlBaHFtNG9kWkJvQUZPbmZSZk0?oc=5",
         "pubDate": "Mon, 19 Oct 2026",
         "source": "朝日新聞"
+      },
+      {
+        "title": "【特定技能・自社支援】「Shienmee」が大型アップデート ビザ申請書類の自動作成と「やることナビゲーション」を搭載",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbHhzcEtQY2pfMk9ua3RyOTVzWVNWM18xNVNLVWlCLXNGNWRROEx1TjBBcFl0cDJRSmxpTHhpeWJTZmdkVUE4NHpodmVDU3pwaXptdnVXc0duSm0yNUNWbm1yUVV0Sy1DNURR?oc=5",
+        "pubDate": "Fri, 27 Nov 2026",
+        "source": "PR TIMES"
       },
       {
         "title": "外国人労働者の特定技能１号、給食業務の受け入れ再開へ…「外食」分野から「飲食料品製造」に変更",
@@ -128,10 +128,10 @@
         "source": "뉴스핌"
       },
       {
-        "title": "[심층진단] 美 관세·EU 환경규제·中 수출통제…동시다발 무역장벽, 한국 수출기업의 ‘복합 리스크’ 시대",
-        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11X2pfMng0RFZzaHgzSTlLN2xtdEtnSkhZZDV0TmRyeXNJZ0k3aTYwelN3MU9WUG5oUE9Kdm12T3ZaSU5UOWxOQ0QwWVQzVFpDWTZmbm5qUndxNUxxdjlDLTZHZ0VuMFZPeUE?oc=5",
-        "pubDate": "Thu, 23 Jul 2026",
-        "source": "뉴스밸류"
+        "title": "국제통상학과 세특, '무역 이슈 요약'만으론 부족하다… 합격 만드는 탐구의 차이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
+        "pubDate": "Wed, 30 Sep 2026",
+        "source": "에듀진 인터넷 교육신문"
       }
     ]
   }
