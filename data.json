@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-27 12:32 KST/JST",
+  "last_updated": "2026-12-28 00:47 KST/JST",
   "fx": {
     "usd_krw": 1335.21,
     "usd_jpy": 161.92,
@@ -14,12 +14,6 @@
         "source": "이데일리"
       },
       {
-        "title": "WTO 균열에 글로벌 물류질서 흔들…‘디지털 관세 장벽’ 비상, 해운·항만 공급망 블록화 덮친다",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHY1OE14SU9TQVBnMGJZZlRsRGlEMzBmUERETGxRNXdLRnlyOTU3LS1NOVdELV9KNTNpek9FVGs5aGhLZnFWSHZhUTBMZEptN1NhM09VWTlKSGdzOUM2cFlOOGxWUlJyaTFZ?oc=5",
-        "pubDate": "Fri, 08 May 2026",
-        "source": "해사신문"
-      },
-      {
         "title": "미중 무역휴전 연장되나…1월 10일 만료, 관세·희토류 향방은",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5VFJ5dktDVjhCYmtFT1g3clk2aXhOcC0tdDJVRmUzY3p2UnlYdThwc3hFTUl3VTVOQlFZOGZ3WTZUa0FPWkZWTDFjRDJ1b1R6QkEyT0U3NUU1Sl9BaXpTMlRNOW5CYU1CY3NvR000YWpoQQ?oc=5",
         "pubDate": "Thu, 17 Dec 2026",
@@ -32,6 +26,12 @@
         "source": "아시아투데이"
       },
       {
+        "title": "“미 중간선거 後 국내 해운물류 단기영향 ‘제한적’”",
+        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tWXRqbkZ0N3UxblBpVmlodVk1N2tXWnVOLXo0SHdNTHZvNWtMTmdRclU3bDh4REt2bGJ3XzRid2RuMV8zNkgtdnJ2cUdnVzN0OUlreFktYThaeTAwbHdaa2R0aGxLTnp2V1JWdjZQSXlkaXIxc09pdUpn?oc=5",
+        "pubDate": "Wed, 11 Nov 2026",
+        "source": "해양한국"
+      },
+      {
         "title": "美中, 무역 휴전 2개월 연장…관세·희토류 수출통제 유예",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTGlqMkQwX0hpZTRPVlFCb3IzblNSenRpRDBIWFp5TzhtOFhxSEdKYUd5YWVMMTBNcnczS19iaG1mYW8wNUVIVEEySlI4OC1ES2ttOGh6NTJQQQ?oc=5",
         "pubDate": "Mon, 09 Nov 2026",
@@ -40,9 +40,9 @@
     ],
     "japan_domestic": [
       {
-        "title": "26日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92eWxiQ0cyTGJUWG0ydE5CNUgwVUdMUXlxWkxnNlk2V04ya3pPYlhzSUw3c2dKSFFDQmFULXJiTWpBYkM2N0Z5UzhHNWRXVEZESU5VNTVoajhVQTBKZzVWS0ZZQ2xnR245Wk54SA?oc=5",
-        "pubDate": "Sat, 26 Dec 2026",
+        "title": "いま国を閉ざす時ではない 急増する外国人、「移民」真正面から議論を",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hUlFnQTBqODhCeDJnbURWYmhlUE5KRmNDeExYZ1NjSTBfNkYwZGFOd0NuYTEwNzc4MFRpN1JyOXlRSnZBR0tzRmd5a1JQXzF4U1p4UVk2SGwxM0dyd3EwRkVmeGl2c3RSNTZpQQ?oc=5",
+        "pubDate": "Sun, 27 Dec 2026",
         "source": "日本経済新聞"
       },
       {
@@ -52,15 +52,15 @@
         "source": "Yahoo!ニュース"
       },
       {
-        "title": "バングラデシュのハシナ前首相、帰国強行予告で緊張 政治混乱に拍車",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1PNU9pb0N3UFp4ek8zVHp4SGxxZkZxQXZBX0kteGd4VXhTcklrUEJGZGlZcU5oZ2E4RFNXRjV5Mm5PakZTRVlRV0ZIenhFMjAwajhyWEVZWjFDYTRWNmhSUWtaY1l0dmxXY3F1eQ?oc=5",
-        "pubDate": "Sun, 27 Dec 2026",
-        "source": "日本経済新聞"
-      },
-      {
         "title": "「ボーナス」に甘える政治のリスク 2030年代の難題に備えを",
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFAtbnV4eFFGdUd6QlpUUnZaSllYdHRFSlpXdkxFS1Y0TXREeGFLZDFwR0JiQUNTTnF3eEl4LXlZdmU4alc3Y3RwcDdsRzEzMEpEZmpjSU5yS0V4c2lwVVFNQWVJbEVjcTdGb3JUNQ?oc=5",
         "pubDate": "Thu, 24 Dec 2026",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "26日の高市首相の動静",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92eWxiQ0cyTGJUWG0ydE5CNUgwVUdMUXlxWkxnNlk2V04ya3pPYlhzSUw3c2dKSFFDQmFULXJiTWpBYkM2N0Z5UzhHNWRXVEZESU5VNTVoajhVQTBKZzVWS0ZZQ2xnR245Wk54SA?oc=5",
+        "pubDate": "Sat, 26 Dec 2026",
         "source": "日本経済新聞"
       },
       {
@@ -110,12 +110,6 @@
         "source": "경기일보"
       },
       {
-        "title": "제16회 대한민국 글로벌파워브랜드 대상 시상식 개최",
-        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTjRHU1ZibmJJcFNnS1FJWWVLaE1GWF82d3RGZWtnQkl0SmVyVVEzS1hoN2FGZFRHVEZTUzNNc2ZHcjlaSFlUTHJVT3B3aWExclZ1QUV0WTZRc3JrMEUydDl2ZTdWa2laSzNHdlkyaW00dw?oc=5",
-        "pubDate": "Thu, 24 Dec 2026",
-        "source": "디스커버리뉴스(DISCOVERYNEWS)"
-      },
-      {
         "title": "[전문가 칼럼] 1,500원 시대…환율이 아닌 ‘신고 시점’을 보라",
         "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMWxGLWtiZWVrR2FmTGYwWWZuOXZDSWJYdGVaLXdEZXduakZmbnNSYnQ5UzdndWdENV9RS1d6bmtYR08wNmYySE5RX25ZNkJoa2hPTzYySVRuTEpjblRhczVuNA?oc=5",
         "pubDate": "Thu, 16 Apr 2026",
@@ -132,6 +126,12 @@
         "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tcnplQkpZYTBJZ1dvUWxYY2dFaHdJdG5zRzlMS1JCVGNJMGFOZkpDdTFKY1IwWHlRV3Fia256UE1LdkxZdGJlaXN3MkVELUhuUWVlZkV4SHIwZk4x?oc=5",
         "pubDate": "Fri, 09 Oct 2026",
         "source": "뉴스핌"
+      },
+      {
+        "title": "국제통상학과 세특, '무역 이슈 요약'만으론 부족하다… 합격 만드는 탐구의 차이",
+        "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBSUGdSMF9sNTEtLXJiTU1aSzJ3eUY2N1YxSm5PNUZLMERPcHJuenRLWDlySjlweHdqVUFzakF5OGVYeXFDeTN0YmpLOV8zS0lmNFlZNk5sMnVVSlV0OHA2NUJPTl9NQmwyc2c?oc=5",
+        "pubDate": "Wed, 30 Sep 2026",
+        "source": "에듀진 인터넷 교육신문"
       }
     ]
   }
