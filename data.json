@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-28 12:57 KST/JST",
+  "last_updated": "2026-12-29 04:37 KST/JST",
   "fx": {
     "usd_krw": 1333.8,
     "usd_jpy": 161.92,
@@ -26,22 +26,28 @@
         "source": "아시아투데이"
       },
       {
-        "title": "“미 중간선거 後 국내 해운물류 단기영향 ‘제한적’”",
-        "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1tWXRqbkZ0N3UxblBpVmlodVk1N2tXWnVOLXo0SHdNTHZvNWtMTmdRclU3bDh4REt2bGJ3XzRid2RuMV8zNkgtdnJ2cUdnVzN0OUlreFktYThaeTAwbHdaa2R0aGxLTnp2V1JWdjZQSXlkaXIxc09pdUpn?oc=5",
-        "pubDate": "Wed, 11 Nov 2026",
-        "source": "해양한국"
-      },
-      {
         "title": "美中, 무역 휴전 2개월 연장…관세·희토류 수출통제 유예",
         "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1VTGlqMkQwX0hpZTRPVlFCb3IzblNSenRpRDBIWFp5TzhtOFhxSEdKYUd5YWVMMTBNcnczS19iaG1mYW8wNUVIVEEySlI4OC1ES2ttOGh6NTJQQQ?oc=5",
         "pubDate": "Mon, 09 Nov 2026",
         "source": "한국경제"
+      },
+      {
+        "title": "美·中 무역휴전 2개월 연장…관세·희토류·한화오션 제재 유예 1월까지",
+        "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
+        "pubDate": "Tue, 10 Nov 2026",
+        "source": "CEO저널"
       }
     ],
     "japan_domestic": [
       {
-        "title": "関芳弘文科相が辞任、「政治とカネ」問題で引責 後任に高階恵美子氏",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5neUZzY2wyN094ZUFTdWM3cUNEREdWcm56RjlXc1J5ZUYyQllVV2xkWUVCMEVwLXFLLWR5ZlBOMkdFTFdEVHZjYXVYZ2xyOFJuSUdGanJwRFpEVy1mMDBIRHFSUmhtUjhqVHBfbA?oc=5",
+        "title": "ネタニヤフ氏、分断政治の代償（The Economist）",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rS25wZkx1d3ZnTV9YRmFtc0pfSzBTUURRY1hSeE1sRlFJMzNwLVVtUElabnExWWZ4UWlONmJNTXFCNW5IME9hVTRoZjl5bW9IRjBUNWNvdVpvd09fcWZfRDM4WVdSNEt0VklSYg?oc=5",
+        "pubDate": "Mon, 28 Dec 2026",
+        "source": "日本経済新聞"
+      },
+      {
+        "title": "春秋（12月29日）政治資産バブル",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hSlkxTE54RkhSMTVORzlVQUhMNE5BX1pIX0lYeE9SQWJRVkM3c19pZG9SZEM3LVVsNTRCYnVQZUpfNnRCMUJUNzZFNGw4UTRhU1k5cjNwUGJaRTR1R1JLeTdrRmctWWVTaGp0VQ?oc=5",
         "pubDate": "Mon, 28 Dec 2026",
         "source": "日本経済新聞"
       },
@@ -52,21 +58,15 @@
         "source": "Yahoo!ニュース"
       },
       {
-        "title": "関文科相「国会日程に影響、良くない」 政治資金パーティー問題で辞任",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE1vc0dhZzZsdXBJTTVEMXNrenZNNm1MUnNkMEduYUFnckdkQjFzOHkwbHZyYW43Mi1oLW5xZ2ozTGowcXpNUkdsTy10M3BoTFFRTlJFZEd2aUl0Y01DR3FaUDBrVkdkemotWVFybg?oc=5",
+        "title": "関芳弘文科相が辞任、「政治とカネ」問題で引責 後任に高階恵美子氏",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5neUZzY2wyN094ZUFTdWM3cUNEREdWcm56RjlXc1J5ZUYyQllVV2xkWUVCMEVwLXFLLWR5ZlBOMkdFTFdEVHZjYXVYZ2xyOFJuSUdGanJwRFpEVy1mMDBIRHFSUmhtUjhqVHBfbA?oc=5",
         "pubDate": "Mon, 28 Dec 2026",
         "source": "日本経済新聞"
       },
       {
-        "title": "26日の高市首相の動静",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE92eWxiQ0cyTGJUWG0ydE5CNUgwVUdMUXlxWkxnNlk2V04ya3pPYlhzSUw3c2dKSFFDQmFULXJiTWpBYkM2N0Z5UzhHNWRXVEZESU5VNTVoajhVQTBKZzVWS0ZZQ2xnR245Wk54SA?oc=5",
-        "pubDate": "Sat, 26 Dec 2026",
-        "source": "日本経済新聞"
-      },
-      {
-        "title": "いま国を閉ざす時ではない 急増する外国人、「移民」真正面から議論を",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hUlFnQTBqODhCeDJnbURWYmhlUE5KRmNDeExYZ1NjSTBfNkYwZGFOd0NuYTEwNzc4MFRpN1JyOXlRSnZBR0tzRmd5a1JQXzF4U1p4UVk2SGwxM0dyd3EwRkVmeGl2c3RSNTZpQQ?oc=5",
-        "pubDate": "Sun, 27 Dec 2026",
+        "title": "文科相辞任の関芳弘氏、パーティー問題次々 立場利用の疑念拭えず",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9QNWhJd0VlTFRKdW55S0lqbnpYalItNUNfcFNpMEs3RmdobENhM19WaG93Z1c4QmZZYWdjQWVYUFRkamFLazNBMHJZOGhZbndWVXFVbVZNRGtvbGYxWU82a2p2TDQ5WW4zNllpYg?oc=5",
+        "pubDate": "Mon, 28 Dec 2026",
         "source": "日本経済新聞"
       }
     ],
@@ -90,9 +90,9 @@
         "source": "時事ドットコム"
       },
       {
-        "title": "【特定技能・自社支援】「Shienmee」が大型アップデート ビザ申請書類の自動作成と「やることナビゲーション」を搭載",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbHhzcEtQY2pfMk9ua3RyOTVzWVNWM18xNVNLVWlCLXNGNWRROEx1TjBBcFl0cDJRSmxpTHhpeWJTZmdkVUE4NHpodmVDU3pwaXptdnVXc0duSm0yNUNWbm1yUVV0Sy1DNURR?oc=5",
-        "pubDate": "Fri, 27 Nov 2026",
+        "title": "【自動車運送業分野】ウズベキスタン共和国内閣府移民庁経由、初の特定技能ドライバー（5名）に在留資格認定証明書（COE）が交付",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5uVXVXd2V4aGtrRllzSUJvLXlJd1BlaDFEaF9PYnNVNXVfaFNGcW56WWJNY3hxdjRtTXhYc2M1WGx1d1ZPTVYxX0VsaHZJNjQyMTdLd19nM0xnek9DVW9CaTJLS1VFbUo0UVNJ?oc=5",
+        "pubDate": "Wed, 14 Oct 2026",
         "source": "PR TIMES"
       },
       {
@@ -116,10 +116,10 @@
         "source": "경기일보"
       },
       {
-        "title": "[전문가 칼럼] 1,500원 시대…환율이 아닌 ‘신고 시점’을 보라",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMWxGLWtiZWVrR2FmTGYwWWZuOXZDSWJYdGVaLXdEZXduakZmbnNSYnQ5UzdndWdENV9RS1d6bmtYR08wNmYySE5RX25ZNkJoa2hPTzYySVRuTEpjblRhczVuNA?oc=5",
-        "pubDate": "Thu, 16 Apr 2026",
-        "source": "조세금융신문"
+        "title": "제16회 대한민국 글로벌파워브랜드 대상 시상식 개최",
+        "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFBkTjRHU1ZibmJJcFNnS1FJWWVLaE1GWF82d3RGZWtnQkl0SmVyVVEzS1hoN2FGZFRHVEZTUzNNc2ZHcjlaSFlUTHJVT3B3aWExclZ1QUV0WTZRc3JrMEUydDl2ZTdWa2laSzNHdlkyaW00dw?oc=5",
+        "pubDate": "Thu, 24 Dec 2026",
+        "source": "디스커버리뉴스(DISCOVERYNEWS)"
       },
       {
         "title": "[산업종합저널 | INDUSTRY SIGNAL] 외환보유액 4,405억弗 축소 속 대미 수출 쏠림…글로벌 금리·환율 변동성 대응 분수령",
@@ -128,10 +128,10 @@
         "source": "산업종합저널"
       },
       {
-        "title": "'수출위한 환율 조작 안해, 中 인민銀, 환율정책 입장 밝혀",
-        "link": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE4tcnplQkpZYTBJZ1dvUWxYY2dFaHdJdG5zRzlMS1JCVGNJMGFOZkpDdTFKY1IwWHlRV3Fia256UE1LdkxZdGJlaXN3MkVELUhuUWVlZkV4SHIwZk4x?oc=5",
-        "pubDate": "Fri, 09 Oct 2026",
-        "source": "뉴스핌"
+        "title": "[전문가 칼럼] 1,500원 시대…환율이 아닌 ‘신고 시점’을 보라",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9HMWxGLWtiZWVrR2FmTGYwWWZuOXZDSWJYdGVaLXdEZXduakZmbnNSYnQ5UzdndWdENV9RS1d6bmtYR08wNmYySE5RX25ZNkJoa2hPTzYySVRuTEpjblRhczVuNA?oc=5",
+        "pubDate": "Thu, 16 Apr 2026",
+        "source": "조세금융신문"
       }
     ]
   }
