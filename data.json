@@ -1,5 +1,5 @@
 {
-  "last_updated": "2026-12-31 13:25 KST/JST",
+  "last_updated": "2027-01-01 01:54 KST/JST",
   "fx": {
     "usd_krw": 1333.88,
     "usd_jpy": 162.46,
@@ -7,6 +7,18 @@
   },
   "news": {
     "logistics": [
+      {
+        "title": "전쟁·관세전쟁 불구, 세계 무역 물동량 역대 최고치 기록",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jRFpLcW9FSjY0REM4a3BLRnp2S3NLS3JrRVJRR0ppRkx0UUVFa2FBVGN5SW1MRGRucVJzUE1lTW4xRTlvYlcyTDUzQjhPRWRKTk8tM25MeV85N3lrVGhLVHl4ekp3TXZJRTA0?oc=5",
+        "pubDate": "Tue, 15 Dec 2026",
+        "source": "물류신문"
+      },
+      {
+        "title": "中, 미·중 '무역전쟁 휴전' 추가 연장 합의",
+        "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNV1E2VWVXN2UxSHVhcFdLVnVjY1J6X1Z6NXhOMG9pdHUxaHN0LTZhdDdoaDJYQng3UGp0SlZOSHdpM0lHWWFuOVpnUENjRGtlcGpveXUycDg1Nk9SMVVMUW1DRnpFSnpTblo4ZmpaLTJwTGFPR29rZkJZcjBVaW9aLQ?oc=5",
+        "pubDate": "Thu, 17 Dec 2026",
+        "source": "이데일리"
+      },
       {
         "title": "미중 무역휴전 연장되나…1월 10일 만료, 관세·희토류 향방은",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5VFJ5dktDVjhCYmtFT1g3clk2aXhOcC0tdDJVRmUzY3p2UnlYdThwc3hFTUl3VTVOQlFZOGZ3WTZUa0FPWkZWTDFjRDJ1b1R6QkEyT0U3NUU1Sl9BaXpTMlRNOW5CYU1CY3NvR000YWpoQQ?oc=5",
@@ -24,24 +36,12 @@
         "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1oQUtMaEtLLWw5dFFkdEdIa25iY3RtMGRvbEpCR1RYVVRUMXAycWJ2b0lwRWpOclhEdnp3MlAyUXNJUklydmxHY3BhOHhSNkpqU2pNZkJUNWdaU2E5S1NZZU5INnVVNWfSAWtBVV95cUxQSjNqSUp1YXVlZmdITHVvcVNtMEFqWFpuY1dZdExVcGJsXzFLZ3l1Q3lzLVlZU0ZranVKYjh5RkNxYlZpRl9VSWpkRUxZM1VfQWFtX09QRXFCMmNvTmtUNldwOUxPWnZHZnRycw?oc=5",
         "pubDate": "Tue, 10 Nov 2026",
         "source": "CEO저널"
-      },
-      {
-        "title": "민주당 美의회 장악에도 보호무역 지속…KMI “해운 영향 제한적, 불확실성은 확대”",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE0wQmwyZkxCbEdXTUxIUlM5eUFEODZuVTlwdS12TDIxbGJBaUtEMllSd2RDczZfd21Tc01yRHNmdjVPNUVlUjl6dG83anNWYkJkVll5YUZkcm1RMEdGSTdEaVduNDhKNzFhNDN3?oc=5",
-        "pubDate": "Tue, 10 Nov 2026",
-        "source": "해사신문"
-      },
-      {
-        "title": "美中, 내년 1월 10일까지 무역 휴전 연장… 시한 직전 추가 유예",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBwUTdJRW9hYWg2anBGVm5GbWtwRmRHVHVzYTgwaWVxLVFDOXlKdEl4SmVBME9IVGJMNXdiS3pHMTAyMVhGY3Q1endneHRnSFBxazlFYUdWZ2h3ZjJDRlhucFRMS3lqRkJ5dTZrVmZR0gFzQVVfeXFMT28yQ0ZUU2xHUGpPRzdyN2dlc3dERDJ2dlVCOUVZS3dydGJJcjc3d1VYY1kyVG5KWkhaNGhXM1VkMnRYdnVDMUxOZ2h0eGV5bkhya3p6dDFpdVNycUNaU21YQlBmM1VlUDZ2SUNNTGkwR3ctNA?oc=5",
-        "pubDate": "Tue, 10 Nov 2026",
-        "source": "한국일보"
       }
     ],
     "japan_domestic": [
       {
-        "title": "春秋（12月29日）政治資産バブル",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9hSlkxTE54RkhSMTVORzlVQUhMNE5BX1pIX0lYeE9SQWJRVkM3c19pZG9SZEM3LVVsNTRCYnVQZUpfNnRCMUJUNzZFNGw4UTRhU1k5cjNwUGJaRTR1R1JLeTdrRmctWWVTaGp0VQ?oc=5",
+        "title": "ネタニヤフ氏、分断政治の代償（The Economist）",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rS25wZkx1d3ZnTV9YRmFtc0pfSzBTUURRY1hSeE1sRlFJMzNwLVVtUElabnExWWZ4UWlONmJNTXFCNW5IME9hVTRoZjl5bW9IRjBUNWNvdVpvd09fcWZfRDM4WVdSNEt0VklSYg?oc=5",
         "pubDate": "Mon, 28 Dec 2026",
         "source": "日本経済新聞"
       },
@@ -50,12 +50,6 @@
         "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBmOUl2WnJFT1hobVd1MzZmRlBmS2V4SGVvWXFYR2NDbHQ0OVR3N0dhN0pZb0ZzRGVhUGkyM09wY0liVHdpMjRvbXdPZFliMzF0ZEo2ZmJDQUZMbnVBR1dtdk1McDBmNnB1a2F2UG9tcHMtLUtUOXdvMFNyRGtsOWs?oc=5",
         "pubDate": "Wed, 23 Dec 2026",
         "source": "Yahoo!ニュース"
-      },
-      {
-        "title": "ネタニヤフ氏、分断政治の代償（The Economist）",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rS25wZkx1d3ZnTV9YRmFtc0pfSzBTUURRY1hSeE1sRlFJMzNwLVVtUElabnExWWZ4UWlONmJNTXFCNW5IME9hVTRoZjl5bW9IRjBUNWNvdVpvd09fcWZfRDM4WVdSNEt0VklSYg?oc=5",
-        "pubDate": "Mon, 28 Dec 2026",
-        "source": "日本経済新聞"
       },
       {
         "title": "毎日フォーラム・特集：毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
@@ -68,6 +62,12 @@
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9adnZEb1FoVzBpQk5XVGlEOG5ocTRuNFRMMHN3aTVMSm5XcURRN2NJNUNlcGk3Q1JLUzByUFdyUWVnZFFvLThLVDdiYkx0anVkejdYRmw0Mzc3Q1dBUkVHVXlHemJfaXJjUzdZ?oc=5",
         "pubDate": "Thu, 28 May 2026",
         "source": "日本経済団体連合会"
+      },
+      {
+        "title": "［社説］初の消費税減税へ 大局観なき政治は禍根を残す",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUS0tSjhvZXlsRV9SZ3Y3dllELTF3STQxVkwtYWlJRTRXMXN6VERhdlp1VS1LZks2YnJsX1NRWGlZNkVrNDF5UGtodVc3RVhCcUVZTkMzakU1RUJ1V01abV9ESkNLa2thajY2Zw?oc=5",
+        "pubDate": "Mon, 14 Dec 2026",
+        "source": "日本経済新聞"
       }
     ],
     "japan_visa": [
@@ -78,21 +78,9 @@
         "source": "朝日新聞"
       },
       {
-        "title": "物流・自動車：物流倉庫分野における特定技能外国人・育成就労外国人の受入れについて",
-        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeDNXWE1OVlp0cmFFMjVMSXVPWGJkNWlXdEk4ZFdyZm10LWFLVzViNENoU1EydW82XzE3aVlDenc2bXptd21wMWVwMlBOZlpOUU9TUTFDQ1hETUNtX2wwMWtBZFpiVmFVUGdZa29MUmZtMl9k?oc=5",
-        "pubDate": "Wed, 03 Jun 2026",
-        "source": "国土交通省"
-      },
-      {
-        "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
-        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByN0VnMnh4cmd3VjdEbDh2ZTRGMm0tUmM3d2swdEY5X0Q3UEJ6X25UNXpRaDZfYllMeG9INzdXSVdFNkVHZk9qWGNRQnczVWthek1IU25RUElzZDByVHJJeUxMVQ?oc=5",
-        "pubDate": "Tue, 04 Aug 2026",
-        "source": "時事ドットコム"
-      },
-      {
-        "title": "特定技能管理システム「SMILEVISA」、在留資格「介護」への変更申請機能を新たに追加",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9QYzNnRkp4X2Z5b1RjQko3dXRyYVlyelVJSFpwM1Q4Q3hUU0JBZ3k4X3ZPMWhYVExMb2NHQ0ZsSVhzVDhicnFKdUVzeUo4XzJoSVBDZTBaMkhtVXR5VU5LUFZUYzh2dl9tMzRn?oc=5",
-        "pubDate": "Tue, 16 Jun 2026",
+        "title": "【特定技能・自社支援】「Shienmee」が大型アップデート ビザ申請書類の自動作成と「やることナビゲーション」を搭載",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbHhzcEtQY2pfMk9ua3RyOTVzWVNWM18xNVNLVWlCLXNGNWRROEx1TjBBcFl0cDJRSmxpTHhpeWJTZmdkVUE4NHpodmVDU3pwaXptdnVXc0duSm0yNUNWbm1yUVV0Sy1DNURR?oc=5",
+        "pubDate": "Fri, 27 Nov 2026",
         "source": "PR TIMES"
       },
       {
@@ -100,6 +88,18 @@
         "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQ1ZoQktUeFZPekEtd2RpWk4yMFFsLUJzQlFyQWY4OEM2OGpPWUtfRFNSb1U1dGZ6MlZ5SmFzR1dlbDBDb2pVakZnN1JWU3dDeFN6ZUFSZmZZMUFRUTBWTmEydndNYWZZenFRaA?oc=5",
         "pubDate": "Fri, 23 Oct 2026",
         "source": "日本経済新聞"
+      },
+      {
+        "title": "カテゴリー審査資料の取扱いについて",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1QV0RHMk9yTjlFemJiYjNlaHd4RVBlaWFVeGh3QlRZRW93dTBJU3BidjViSGowMXhleXplcTRTNFM5TDdLNGtsdGpqLVVtdDQyUzJUNXJ0Qm9iS3gtbUVnRmlpVGNvMWZhSXNvampYNVIwTEk4?oc=5",
+        "pubDate": "Tue, 15 Dec 2026",
+        "source": "にしやま行政書士事務所"
+      },
+      {
+        "title": "外国人労働者の特定技能１号、給食業務の受け入れ再開へ…「外食」分野から「飲食料品製造」に変更",
+        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZdGZab3FJOEV2NTJRMzhPc0hpc1NyT1h1YXh0MV9peXpNSU15a0RPOWFpck5WWE83UTVudVh4Znk2VmsxZTVWOW5sOEYwamRZbzlLTUdld3NtUm9zTVJocnRsQW1jZw?oc=5",
+        "pubDate": "Mon, 19 Oct 2026",
+        "source": "読売新聞"
       }
     ],
     "global": [
