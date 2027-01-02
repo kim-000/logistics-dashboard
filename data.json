@@ -1,5 +1,5 @@
 {
-  "last_updated": "2027-01-02 13:08 KST/JST",
+  "last_updated": "2027-01-03 00:55 KST/JST",
   "fx": {
     "usd_krw": 1329.78,
     "usd_jpy": 162.81,
@@ -20,16 +20,16 @@
         "source": "이데일리"
       },
       {
-        "title": "WTO 균열에 글로벌 물류질서 흔들…‘디지털 관세 장벽’ 비상, 해운·항만 공급망 블록화 덮친다",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5WTHY1OE14SU9TQVBnMGJZZlRsRGlEMzBmUERETGxRNXdLRnlyOTU3LS1NOVdELV9KNTNpek9FVGs5aGhLZnFWSHZhUTBMZEptN1NhM09VWTlKSGdzOUM2cFlOOGxWUlJyaTFZ?oc=5",
-        "pubDate": "Fri, 08 May 2026",
-        "source": "해사신문"
-      },
-      {
         "title": "미중 무역휴전 연장되나…1월 10일 만료, 관세·희토류 향방은",
         "link": "https://news.google.com/rss/articles/CBMickFVX3lxTFB5VFJ5dktDVjhCYmtFT1g3clk2aXhOcC0tdDJVRmUzY3p2UnlYdThwc3hFTUl3VTVOQlFZOGZ3WTZUa0FPWkZWTDFjRDJ1b1R6QkEyT0U3NUU1Sl9BaXpTMlRNOW5CYU1CY3NvR000YWpoQQ?oc=5",
         "pubDate": "Thu, 17 Dec 2026",
         "source": "톱스타뉴스"
+      },
+      {
+        "title": "[지인엽의 법과 경제] 전략산업정책, 보호무역의 귀환이 아니다",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5DNDVkaUg5cmJmZkNRLW52a1JROHp6NHlFazFyaEYtM05hemdvcFNvMWVDUHhlX285MklTQ19SVnNDa1RuUFpSaENUTXF1Wl9VU1BKYlQtcE5UdldfMXlsWFFacmdRX1hnTG5OZ0VR?oc=5",
+        "pubDate": "Tue, 08 Dec 2026",
+        "source": "아시아투데이"
       },
       {
         "title": "美中, 무역 휴전 2개월 연장…관세·희토류 수출통제 유예",
@@ -39,6 +39,12 @@
       }
     ],
     "japan_domestic": [
+      {
+        "title": "ポッドキャスト：混迷深まる世界と日本 政治部長、経済部長が2027年を大胆予測",
+        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1JYmMyaWpDS3R6UFdBVEpmWmNaUmVGdDNYSlM1ZFgtbWlPSktNdG9IcjFSOHRDeVg2UzlCdmZIOG5lUURycXphX0lEYzkxRURMQ21rekhLdWZsbmhkbVZZdkNvWHNNT0Et?oc=5",
+        "pubDate": "Sat, 02 Jan 2027",
+        "source": "毎日新聞"
+      },
       {
         "title": "日本株 日本企業時価総額上位ランキング",
         "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lVkszU0xJSXJDT1RlS0RHVmdyR0U2WG9tekFkOUt5YnY5aFBCYm5rcUtoamFzbnJFeXZrRFhSYldPRzQ5MnhiRlRhSHhQQ0hpUHZGVkw5eVgwdjl5cXQzM2k2VEFidlZHUTRsWDN3?oc=5",
@@ -52,22 +58,16 @@
         "source": "Yahoo!ニュース"
       },
       {
-        "title": "毎日フォーラム・特集：毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
-        "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOR0l3NnpSYnJrQjQtaFBUUVFfdTRDRHBPR3dRVjdKQWRpdk8xR2x0dlJTU05EazhvMnlqVTJGam5XUjR2UGJUUnhya2RWcHlCYzJmRnl6WWtqYm9ISWxrNVhjdE5PaUxu?oc=5",
-        "pubDate": "Thu, 10 Dec 2026",
-        "source": "毎日新聞"
-      },
-      {
-        "title": "ベトナムの政治経済情勢 (2026年5月28日 No.3730)",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9adnZEb1FoVzBpQk5XVGlEOG5ocTRuNFRMMHN3aTVMSm5XcURRN2NJNUNlcGk3Q1JLUzByUFdyUWVnZFFvLThLVDdiYkx0anVkejdYRmw0Mzc3Q1dBUkVHVXlHemJfaXJjUzdZ?oc=5",
-        "pubDate": "Thu, 28 May 2026",
-        "source": "日本経済団体連合会"
-      },
-      {
-        "title": "［社説］初の消費税減税へ 大局観なき政治は禍根を残す",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUS0tSjhvZXlsRV9SZ3Y3dllELTF3STQxVkwtYWlJRTRXMXN6VERhdlp1VS1LZks2YnJsX1NRWGlZNkVrNDF5UGtodVc3RVhCcUVZTkMzakU1RUJ1V01abV9ESkNLa2thajY2Zw?oc=5",
-        "pubDate": "Mon, 14 Dec 2026",
+        "title": "安定装う「大国政治」の罪 2027年、日本は秩序回復と同盟強化へ行動を",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9xNTZ4Mk1WZlVDT1h1ZEVTY0NtVEtSZGQ1ODlVY2wzeEVwcGEwUWFYR1lPSW9QdXU3SWxkRE40SVd1RkpNVEU1ZDBaYkFEdUYtVDhxZHY2UmdiRHN6LXo0ajgxNUFyclJmOXBhSg?oc=5",
+        "pubDate": "Wed, 23 Dec 2026",
         "source": "日本経済新聞"
+      },
+      {
+        "title": "高市政権１年、積極財政は何を実現したのか 成長投資の拡大を",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE95WmNaNEQxQS12dmp2SDFKQVdoQmlFc0JUdWtSVG05ZEJvSzFrdmZjQkJ1d2w4ZkU5N2dobmx4ZEQxV3VST0Q0a2lQTlBwai11SWFHVlZuM2MzUU1DYzJzaXlvYw?oc=5",
+        "pubDate": "Thu, 12 Nov 2026",
+        "source": "言論NPO"
       }
     ],
     "japan_visa": [
