@@ -1,9 +1,9 @@
 {
-  "last_updated": "2027-01-02 02:00 KST/JST",
+  "last_updated": "2027-01-02 13:08 KST/JST",
   "fx": {
-    "usd_krw": 1329.67,
-    "usd_jpy": 162.74,
-    "jpy_100_krw": 817.05
+    "usd_krw": 1329.78,
+    "usd_jpy": 162.81,
+    "jpy_100_krw": 816.77
   },
   "news": {
     "logistics": [
@@ -40,9 +40,9 @@
     ],
     "japan_domestic": [
       {
-        "title": "ネタニヤフ氏、分断政治の代償（The Economist）",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9rS25wZkx1d3ZnTV9YRmFtc0pfSzBTUURRY1hSeE1sRlFJMzNwLVVtUElabnExWWZ4UWlONmJNTXFCNW5IME9hVTRoZjl5bW9IRjBUNWNvdVpvd09fcWZfRDM4WVdSNEt0VklSYg?oc=5",
-        "pubDate": "Mon, 28 Dec 2026",
+        "title": "日本株 日本企業時価総額上位ランキング",
+        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lVkszU0xJSXJDT1RlS0RHVmdyR0U2WG9tekFkOUt5YnY5aFBCYm5rcUtoamFzbnJFeXZrRFhSYldPRzQ5MnhiRlRhSHhQQ0hpUHZGVkw5eVgwdjl5cXQzM2k2VEFidlZHUTRsWDN3?oc=5",
+        "pubDate": "Wed, 30 Dec 2026",
         "source": "日本経済新聞"
       },
       {
@@ -52,21 +52,21 @@
         "source": "Yahoo!ニュース"
       },
       {
-        "title": "ベトナムの政治経済情勢 (2026年5月28日 No.3730)",
-        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9adnZEb1FoVzBpQk5XVGlEOG5ocTRuNFRMMHN3aTVMSm5XcURRN2NJNUNlcGk3Q1JLUzByUFdyUWVnZFFvLThLVDdiYkx0anVkejdYRmw0Mzc3Q1dBUkVHVXlHemJfaXJjUzdZ?oc=5",
-        "pubDate": "Thu, 28 May 2026",
-        "source": "日本経済団体連合会"
-      },
-      {
         "title": "毎日フォーラム・特集：毎日フォーラムシンポジウム この国のかたちを問う－－日本経済、政治済、外交の今後",
         "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBOR0l3NnpSYnJrQjQtaFBUUVFfdTRDRHBPR3dRVjdKQWRpdk8xR2x0dlJTU05EazhvMnlqVTJGam5XUjR2UGJUUnhya2RWcHlCYzJmRnl6WWtqYm9ISWxrNVhjdE5PaUxu?oc=5",
         "pubDate": "Thu, 10 Dec 2026",
         "source": "毎日新聞"
       },
       {
-        "title": "日本株 日本企業時価総額上位ランキング",
-        "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9lVkszU0xJSXJDT1RlS0RHVmdyR0U2WG9tekFkOUt5YnY5aFBCYm5rcUtoamFzbnJFeXZrRFhSYldPRzQ5MnhiRlRhSHhQQ0hpUHZGVkw5eVgwdjl5cXQzM2k2VEFidlZHUTRsWDN3?oc=5",
-        "pubDate": "Wed, 30 Dec 2026",
+        "title": "ベトナムの政治経済情勢 (2026年5月28日 No.3730)",
+        "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE9adnZEb1FoVzBpQk5XVGlEOG5ocTRuNFRMMHN3aTVMSm5XcURRN2NJNUNlcGk3Q1JLUzByUFdyUWVnZFFvLThLVDdiYkx0anVkejdYRmw0Mzc3Q1dBUkVHVXlHemJfaXJjUzdZ?oc=5",
+        "pubDate": "Thu, 28 May 2026",
+        "source": "日本経済団体連合会"
+      },
+      {
+        "title": "［社説］初の消費税減税へ 大局観なき政治は禍根を残す",
+        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9UUS0tSjhvZXlsRV9SZ3Y3dllELTF3STQxVkwtYWlJRTRXMXN6VERhdlp1VS1LZks2YnJsX1NRWGlZNkVrNDF5UGtodVc3RVhCcUVZTkMzakU1RUJ1V01abV9ESkNLa2thajY2Zw?oc=5",
+        "pubDate": "Mon, 14 Dec 2026",
         "source": "日本経済新聞"
       }
     ],
@@ -84,22 +84,22 @@
         "source": "朝日新聞"
       },
       {
+        "title": "物流・自動車：物流倉庫分野における特定技能外国人・育成就労外国人の受入れについて",
+        "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5FeDNXWE1OVlp0cmFFMjVMSXVPWGJkNWlXdEk4ZFdyZm10LWFLVzViNENoU1EydW82XzE3aVlDenc2bXptd21wMWVwMlBOZlpOUU9TUTFDQ1hETUNtX2wwMWtBZFpiVmFVUGdZa29MUmZtMl9k?oc=5",
+        "pubDate": "Wed, 03 Jun 2026",
+        "source": "国土交通省"
+      },
+      {
         "title": "【特定技能・自社支援】「Shienmee」が大型アップデート ビザ申請書類の自動作成と「やることナビゲーション」を搭載",
         "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5JbHhzcEtQY2pfMk9ua3RyOTVzWVNWM18xNVNLVWlCLXNGNWRROEx1TjBBcFl0cDJRSmxpTHhpeWJTZmdkVUE4NHpodmVDU3pwaXptdnVXc0duSm0yNUNWbm1yUVV0Sy1DNURR?oc=5",
         "pubDate": "Fri, 27 Nov 2026",
         "source": "PR TIMES"
       },
       {
-        "title": "特例で日本在留のミャンマー人3万人 「フリータービザ」化に課題",
-        "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9FQ1ZoQktUeFZPekEtd2RpWk4yMFFsLUJzQlFyQWY4OEM2OGpPWUtfRFNSb1U1dGZ6MlZ5SmFzR1dlbDBDb2pVakZnN1JWU3dDeFN6ZUFSZmZZMUFRUTBWTmEydndNYWZZenFRaA?oc=5",
-        "pubDate": "Fri, 23 Oct 2026",
-        "source": "日本経済新聞"
-      },
-      {
-        "title": "外国人労働者の特定技能１号、給食業務の受け入れ再開へ…「外食」分野から「飲食料品製造」に変更",
-        "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5ZdGZab3FJOEV2NTJRMzhPc0hpc1NyT1h1YXh0MV9peXpNSU15a0RPOWFpck5WWE83UTVudVh4Znk2VmsxZTVWOW5sOEYwamRZbzlLTUdld3NtUm9zTVJocnRsQW1jZw?oc=5",
-        "pubDate": "Mon, 19 Oct 2026",
-        "source": "読売新聞"
+        "title": "特定技能２号に「在留５年」 政府、来年１月施行方針",
+        "link": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFByN0VnMnh4cmd3VjdEbDh2ZTRGMm0tUmM3d2swdEY5X0Q3UEJ6X25UNXpRaDZfYllMeG9INzdXSVdFNkVHZk9qWGNRQnczVWthek1IU25RUElzZDByVHJJeUxMVQ?oc=5",
+        "pubDate": "Tue, 04 Aug 2026",
+        "source": "時事ドットコム"
       }
     ],
     "global": [
